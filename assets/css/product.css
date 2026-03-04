@@ -1,0 +1,26 @@
+.breadcrumb {
+    margin: 0;
+    background: transparent;
+    padding: 0;
+    font-size: 0.95rem;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    display: none;
+}
+
+.breadcrumb-item a {
+    color: #929292;
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+.breadcrumb-item a:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+}
+
+.breadcrumb-item.active {
+    color: #2E2E2E;
+    font-weight: 500;
+}

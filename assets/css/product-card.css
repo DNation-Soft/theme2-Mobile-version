@@ -1,0 +1,50 @@
+.p-image-c {
+    overflow: hidden;
+    height: auto;
+    max-height: 172px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-container {
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 50px;
+    background: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-container button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #F0F0F0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+}
+
+.p-title {
+    text-decoration: none;
+    color: #2E2E2E;
+    font-size: 12px;
+    line-height: 22px;
+}
+
+.p-price {
+    font-size: 18px;
+    color: #1F1F1F;
+    font-weight: 500;
+}
+
+.p-image-c img {
+    min-width: 140px;
+}

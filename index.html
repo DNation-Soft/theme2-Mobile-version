@@ -1,0 +1,3232 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your website description here">
+  <meta name="keywords" content="keyword1, keyword2, keyword3">
+  <meta name="author" content="Your Name or Company">
+
+  <!-- Bootstrap CSS -->
+  <title>RoyalWatch</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <!-- fonts start  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet">
+  </noscript>
+
+
+  <style>
+    /* Critical CSS for https://ccart2m.netlify.app/ */
+    @charset "UTF-8";
+
+    :root {
+      --animate-duration: 1s;
+      --animate-delay: 1s;
+      --animate-repeat: 1
+    }
+
+    @charset "UTF-8";
+
+    :root {
+      --bs-blue: #0d6efd;
+      --bs-indigo: #6610f2;
+      --bs-purple: #6f42c1;
+      --bs-pink: #d63384;
+      --bs-red: #dc3545;
+      --bs-orange: #fd7e14;
+      --bs-yellow: #ffc107;
+      --bs-green: #198754;
+      --bs-teal: #20c997;
+      --bs-cyan: #0dcaf0;
+      --bs-black: #000;
+      --bs-white: #fff;
+      --bs-gray: #6c757d;
+      --bs-gray-dark: #343a40;
+      --bs-gray-100: #f8f9fa;
+      --bs-gray-200: #e9ecef;
+      --bs-gray-300: #dee2e6;
+      --bs-gray-400: #ced4da;
+      --bs-gray-500: #adb5bd;
+      --bs-gray-600: #6c757d;
+      --bs-gray-700: #495057;
+      --bs-gray-800: #343a40;
+      --bs-gray-900: #212529;
+      --bs-primary: #0d6efd;
+      --bs-secondary: #6c757d;
+      --bs-success: #198754;
+      --bs-info: #0dcaf0;
+      --bs-warning: #ffc107;
+      --bs-danger: #dc3545;
+      --bs-light: #f8f9fa;
+      --bs-dark: #212529;
+      --bs-primary-rgb: 13, 110, 253;
+      --bs-secondary-rgb: 108, 117, 125;
+      --bs-success-rgb: 25, 135, 84;
+      --bs-info-rgb: 13, 202, 240;
+      --bs-warning-rgb: 255, 193, 7;
+      --bs-danger-rgb: 220, 53, 69;
+      --bs-light-rgb: 248, 249, 250;
+      --bs-dark-rgb: 33, 37, 41;
+      --bs-primary-text-emphasis: #052c65;
+      --bs-secondary-text-emphasis: #2b2f32;
+      --bs-success-text-emphasis: #0a3622;
+      --bs-info-text-emphasis: #055160;
+      --bs-warning-text-emphasis: #664d03;
+      --bs-danger-text-emphasis: #58151c;
+      --bs-light-text-emphasis: #495057;
+      --bs-dark-text-emphasis: #495057;
+      --bs-primary-bg-subtle: #cfe2ff;
+      --bs-secondary-bg-subtle: #e2e3e5;
+      --bs-success-bg-subtle: #d1e7dd;
+      --bs-info-bg-subtle: #cff4fc;
+      --bs-warning-bg-subtle: #fff3cd;
+      --bs-danger-bg-subtle: #f8d7da;
+      --bs-light-bg-subtle: #fcfcfd;
+      --bs-dark-bg-subtle: #ced4da;
+      --bs-primary-border-subtle: #9ec5fe;
+      --bs-secondary-border-subtle: #c4c8cb;
+      --bs-success-border-subtle: #a3cfbb;
+      --bs-info-border-subtle: #9eeaf9;
+      --bs-warning-border-subtle: #ffe69c;
+      --bs-danger-border-subtle: #f1aeb5;
+      --bs-light-border-subtle: #e9ecef;
+      --bs-dark-border-subtle: #adb5bd;
+      --bs-white-rgb: 255, 255, 255;
+      --bs-black-rgb: 0, 0, 0;
+      --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+      --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+      --bs-body-font-family: var(--bs-font-sans-serif);
+      --bs-body-font-size: 1rem;
+      --bs-body-font-weight: 400;
+      --bs-body-line-height: 1.5;
+      --bs-body-color: #212529;
+      --bs-body-color-rgb: 33, 37, 41;
+      --bs-body-bg: #fff;
+      --bs-body-bg-rgb: 255, 255, 255;
+      --bs-emphasis-color: #000;
+      --bs-emphasis-color-rgb: 0, 0, 0;
+      --bs-secondary-color: rgba(33, 37, 41, 0.75);
+      --bs-secondary-color-rgb: 33, 37, 41;
+      --bs-secondary-bg: #e9ecef;
+      --bs-secondary-bg-rgb: 233, 236, 239;
+      --bs-tertiary-color: rgba(33, 37, 41, 0.5);
+      --bs-tertiary-color-rgb: 33, 37, 41;
+      --bs-tertiary-bg: #f8f9fa;
+      --bs-tertiary-bg-rgb: 248, 249, 250;
+      --bs-heading-color: inherit;
+      --bs-link-color: #0d6efd;
+      --bs-link-color-rgb: 13, 110, 253;
+      --bs-link-decoration: underline;
+      --bs-link-hover-color: #0a58ca;
+      --bs-link-hover-color-rgb: 10, 88, 202;
+      --bs-code-color: #d63384;
+      --bs-highlight-color: #212529;
+      --bs-highlight-bg: #fff3cd;
+      --bs-border-width: 1px;
+      --bs-border-style: solid;
+      --bs-border-color: #dee2e6;
+      --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+      --bs-border-radius: 0.375rem;
+      --bs-border-radius-sm: 0.25rem;
+      --bs-border-radius-lg: 0.5rem;
+      --bs-border-radius-xl: 1rem;
+      --bs-border-radius-xxl: 2rem;
+      --bs-border-radius-2xl: var(--bs-border-radius-xxl);
+      --bs-border-radius-pill: 50rem;
+      --bs-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+      --bs-box-shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+      --bs-box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+      --bs-box-shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.075);
+      --bs-focus-ring-width: 0.25rem;
+      --bs-focus-ring-opacity: 0.25;
+      --bs-focus-ring-color: rgba(13, 110, 253, 0.25);
+      --bs-form-valid-color: #198754;
+      --bs-form-valid-border-color: #198754;
+      --bs-form-invalid-color: #dc3545;
+      --bs-form-invalid-border-color: #dc3545
+    }
+
+    *,
+    ::after,
+    ::before {
+      box-sizing: border-box
+    }
+
+    @media (prefers-reduced-motion:no-preference) {
+      :root {
+        scroll-behavior: smooth
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--bs-body-font-family);
+      font-size: var(--bs-body-font-size);
+      font-weight: var(--bs-body-font-weight);
+      line-height: var(--bs-body-line-height);
+      color: var(--bs-body-color);
+      text-align: var(--bs-body-text-align);
+      background-color: var(--bs-body-bg);
+      -webkit-text-size-adjust: 100%
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: .5rem;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--bs-heading-color)
+    }
+
+    h2 {
+      font-size: calc(1.325rem + .9vw)
+    }
+
+    @media (min-width:1200px) {
+      h2 {
+        font-size: 2rem
+      }
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 1rem
+    }
+
+    ul {
+      padding-left: 2rem
+    }
+
+    ul {
+      margin-top: 0;
+      margin-bottom: 1rem
+    }
+
+    ul ul {
+      margin-bottom: 0
+    }
+
+    a {
+      color: rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));
+      text-decoration: underline
+    }
+
+    img,
+    svg {
+      vertical-align: middle
+    }
+
+    label {
+      display: inline-block
+    }
+
+    button {
+      border-radius: 0
+    }
+
+    button,
+    input {
+      margin: 0;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: inherit
+    }
+
+    button {
+      text-transform: none
+    }
+
+    [type=button],
+    button {
+      -webkit-appearance: button
+    }
+
+    ::-moz-focus-inner {
+      padding: 0;
+      border-style: none
+    }
+
+    ::-webkit-datetime-edit-day-field,
+    ::-webkit-datetime-edit-fields-wrapper,
+    ::-webkit-datetime-edit-hour-field,
+    ::-webkit-datetime-edit-minute,
+    ::-webkit-datetime-edit-month-field,
+    ::-webkit-datetime-edit-text,
+    ::-webkit-datetime-edit-year-field {
+      padding: 0
+    }
+
+    ::-webkit-inner-spin-button {
+      height: auto
+    }
+
+    ::-webkit-search-decoration {
+      -webkit-appearance: none
+    }
+
+    ::-webkit-color-swatch-wrapper {
+      padding: 0
+    }
+
+    ::-webkit-file-upload-button {
+      font: inherit;
+      -webkit-appearance: button
+    }
+
+    ::file-selector-button {
+      font: inherit;
+      -webkit-appearance: button
+    }
+
+    iframe {
+      border: 0
+    }
+
+    .img-fluid {
+      max-width: 100%;
+      height: auto
+    }
+
+    .container,
+    .container-fluid {
+      --bs-gutter-x: 1.5rem;
+      --bs-gutter-y: 0;
+      width: 100%;
+      padding-right: calc(var(--bs-gutter-x) * .5);
+      padding-left: calc(var(--bs-gutter-x) * .5);
+      margin-right: auto;
+      margin-left: auto
+    }
+
+    @media (min-width:576px) {
+      .container {
+        max-width: 540px
+      }
+    }
+
+    @media (min-width:768px) {
+      .container {
+        max-width: 720px
+      }
+    }
+
+    @media (min-width:992px) {
+      .container {
+        max-width: 960px
+      }
+    }
+
+    @media (min-width:1200px) {
+      .container {
+        max-width: 1140px
+      }
+    }
+
+    @media (min-width:1400px) {
+      .container {
+        max-width: 1320px
+      }
+    }
+
+    :root {
+      --bs-breakpoint-xs: 0;
+      --bs-breakpoint-sm: 576px;
+      --bs-breakpoint-md: 768px;
+      --bs-breakpoint-lg: 992px;
+      --bs-breakpoint-xl: 1200px;
+      --bs-breakpoint-xxl: 1400px
+    }
+
+    .row {
+      --bs-gutter-x: 1.5rem;
+      --bs-gutter-y: 0;
+      display: flex;
+      flex-wrap: wrap;
+      margin-top: calc(-1 * var(--bs-gutter-y));
+      margin-right: calc(-.5 * var(--bs-gutter-x));
+      margin-left: calc(-.5 * var(--bs-gutter-x))
+    }
+
+    .row>* {
+      flex-shrink: 0;
+      width: 100%;
+      max-width: 100%;
+      padding-right: calc(var(--bs-gutter-x) * .5);
+      padding-left: calc(var(--bs-gutter-x) * .5);
+      margin-top: var(--bs-gutter-y)
+    }
+
+    .row-cols-2>* {
+      flex: 0 0 auto;
+      width: 50%
+    }
+
+    .g-3 {
+      --bs-gutter-x: 1rem
+    }
+
+    .g-3 {
+      --bs-gutter-y: 1rem
+    }
+
+    .form-check {
+      display: block;
+      min-height: 1.5rem;
+      padding-left: 1.5em;
+      margin-bottom: .125rem
+    }
+
+    .form-check .form-check-input {
+      float: left;
+      margin-left: -1.5em
+    }
+
+    .form-check-input {
+      --bs-form-check-bg: var(--bs-body-bg);
+      flex-shrink: 0;
+      width: 1em;
+      height: 1em;
+      margin-top: .25em;
+      vertical-align: top;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-color: var(--bs-form-check-bg);
+      background-image: var(--bs-form-check-bg-image);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      border: var(--bs-border-width) solid var(--bs-border-color);
+      -webkit-print-color-adjust: exact;
+      color-adjust: exact;
+      print-color-adjust: exact
+    }
+
+    .form-check-input[type=checkbox] {
+      border-radius: .25em
+    }
+
+    .form-check-input:checked {
+      background-color: #0d6efd;
+      border-color: #0d6efd
+    }
+
+    .form-check-input:checked[type=checkbox] {
+      --bs-form-check-bg-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e")
+    }
+
+    .btn {
+      --bs-btn-padding-x: 0.75rem;
+      --bs-btn-padding-y: 0.375rem;
+      --bs-btn-font-family: ;
+      --bs-btn-font-size: 1rem;
+      --bs-btn-font-weight: 400;
+      --bs-btn-line-height: 1.5;
+      --bs-btn-color: var(--bs-body-color);
+      --bs-btn-bg: transparent;
+      --bs-btn-border-width: var(--bs-border-width);
+      --bs-btn-border-color: transparent;
+      --bs-btn-border-radius: var(--bs-border-radius);
+      --bs-btn-hover-border-color: transparent;
+      --bs-btn-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 1px 1px rgba(0, 0, 0, 0.075);
+      --bs-btn-disabled-opacity: 0.65;
+      --bs-btn-focus-box-shadow: 0 0 0 0.25rem rgba(var(--bs-btn-focus-shadow-rgb), .5);
+      display: inline-block;
+      padding: var(--bs-btn-padding-y) var(--bs-btn-padding-x);
+      font-family: var(--bs-btn-font-family);
+      font-size: var(--bs-btn-font-size);
+      font-weight: var(--bs-btn-font-weight);
+      line-height: var(--bs-btn-line-height);
+      color: var(--bs-btn-color);
+      text-align: center;
+      text-decoration: none;
+      vertical-align: middle;
+      border: var(--bs-btn-border-width) solid var(--bs-btn-border-color);
+      border-radius: var(--bs-btn-border-radius);
+      background-color: var(--bs-btn-bg)
+    }
+
+    .btn-light {
+      --bs-btn-color: #000;
+      --bs-btn-bg: #f8f9fa;
+      --bs-btn-border-color: #f8f9fa;
+      --bs-btn-hover-color: #000;
+      --bs-btn-hover-bg: #d3d4d5;
+      --bs-btn-hover-border-color: #c6c7c8;
+      --bs-btn-focus-shadow-rgb: 211, 212, 213;
+      --bs-btn-active-color: #000;
+      --bs-btn-active-bg: #c6c7c8;
+      --bs-btn-active-border-color: #babbbc;
+      --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+      --bs-btn-disabled-color: #000;
+      --bs-btn-disabled-bg: #f8f9fa;
+      --bs-btn-disabled-border-color: #f8f9fa
+    }
+
+    .btn-dark {
+      --bs-btn-color: #fff;
+      --bs-btn-bg: #212529;
+      --bs-btn-border-color: #212529;
+      --bs-btn-hover-color: #fff;
+      --bs-btn-hover-bg: #424649;
+      --bs-btn-hover-border-color: #373b3e;
+      --bs-btn-focus-shadow-rgb: 66, 70, 73;
+      --bs-btn-active-color: #fff;
+      --bs-btn-active-bg: #4d5154;
+      --bs-btn-active-border-color: #373b3e;
+      --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+      --bs-btn-disabled-color: #fff;
+      --bs-btn-disabled-bg: #212529;
+      --bs-btn-disabled-border-color: #212529
+    }
+
+    .btn-link {
+      --bs-btn-font-weight: 400;
+      --bs-btn-color: var(--bs-link-color);
+      --bs-btn-bg: transparent;
+      --bs-btn-border-color: transparent;
+      --bs-btn-hover-color: var(--bs-link-hover-color);
+      --bs-btn-hover-border-color: transparent;
+      --bs-btn-active-color: var(--bs-link-hover-color);
+      --bs-btn-active-border-color: transparent;
+      --bs-btn-disabled-color: #6c757d;
+      --bs-btn-disabled-border-color: transparent;
+      --bs-btn-box-shadow: 0 0 0 #000;
+      --bs-btn-focus-shadow-rgb: 49, 132, 253;
+      text-decoration: underline
+    }
+
+    .collapse:not(.show) {
+      display: none
+    }
+
+    .btn-close {
+      --bs-btn-close-color: #000;
+      --bs-btn-close-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414'/%3e%3c/svg%3e");
+      --bs-btn-close-opacity: 0.5;
+      --bs-btn-close-hover-opacity: 0.75;
+      --bs-btn-close-focus-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+      --bs-btn-close-focus-opacity: 1;
+      --bs-btn-close-disabled-opacity: 0.25;
+      box-sizing: content-box;
+      width: 1em;
+      height: 1em;
+      padding: .25em .25em;
+      color: var(--bs-btn-close-color);
+      background: transparent var(--bs-btn-close-bg) center/1em auto no-repeat;
+      filter: var(--bs-btn-close-filter);
+      border: 0;
+      border-radius: .375rem;
+      opacity: var(--bs-btn-close-opacity)
+    }
+
+    .btn-close-white {
+      --bs-btn-close-filter: invert(1) grayscale(100%) brightness(200%)
+    }
+
+    :root {
+      --bs-btn-close-filter:
+    }
+
+    :root {
+      --bs-carousel-indicator-active-bg: #fff;
+      --bs-carousel-caption-color: #fff;
+      --bs-carousel-control-icon-filter:
+    }
+
+    .offcanvas {
+      --bs-offcanvas-zindex: 1045;
+      --bs-offcanvas-width: 400px;
+      --bs-offcanvas-height: 30vh;
+      --bs-offcanvas-padding-x: 1rem;
+      --bs-offcanvas-padding-y: 1rem;
+      --bs-offcanvas-color: var(--bs-body-color);
+      --bs-offcanvas-bg: var(--bs-body-bg);
+      --bs-offcanvas-border-width: var(--bs-border-width);
+      --bs-offcanvas-border-color: var(--bs-border-color-translucent);
+      --bs-offcanvas-box-shadow: var(--bs-box-shadow-sm);
+      --bs-offcanvas-title-line-height: 1.5
+    }
+
+    .offcanvas {
+      position: fixed;
+      bottom: 0;
+      z-index: var(--bs-offcanvas-zindex);
+      display: flex;
+      flex-direction: column;
+      max-width: 100%;
+      color: var(--bs-offcanvas-color);
+      visibility: hidden;
+      background-color: var(--bs-offcanvas-bg);
+      background-clip: padding-box;
+      outline: 0
+    }
+
+    .offcanvas.offcanvas-bottom {
+      right: 0;
+      left: 0;
+      height: var(--bs-offcanvas-height);
+      max-height: 100%;
+      border-top: var(--bs-offcanvas-border-width) solid var(--bs-offcanvas-border-color);
+      transform: translateY(100%)
+    }
+
+    .offcanvas-header {
+      display: flex;
+      align-items: center;
+      padding: var(--bs-offcanvas-padding-y) var(--bs-offcanvas-padding-x)
+    }
+
+    .offcanvas-header .btn-close {
+      padding: calc(var(--bs-offcanvas-padding-y) * .5) calc(var(--bs-offcanvas-padding-x) * .5);
+      margin-top: calc(-.5 * var(--bs-offcanvas-padding-y));
+      margin-right: calc(-.5 * var(--bs-offcanvas-padding-x));
+      margin-bottom: calc(-.5 * var(--bs-offcanvas-padding-y));
+      margin-left: auto
+    }
+
+    .offcanvas-title {
+      margin-bottom: 0;
+      line-height: var(--bs-offcanvas-title-line-height)
+    }
+
+    .offcanvas-body {
+      flex-grow: 1;
+      padding: var(--bs-offcanvas-padding-y) var(--bs-offcanvas-padding-x);
+      overflow-y: auto
+    }
+
+    .ratio {
+      position: relative;
+      width: 100%
+    }
+
+    .ratio::before {
+      display: block;
+      padding-top: var(--bs-aspect-ratio);
+      content: ""
+    }
+
+    .ratio>* {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%
+    }
+
+    .visually-hidden {
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important
+    }
+
+    .visually-hidden:not(caption) {
+      position: absolute !important
+    }
+
+    .object-fit-cover {
+      -o-object-fit: cover !important;
+      object-fit: cover !important
+    }
+
+    .d-block {
+      display: block !important
+    }
+
+    .d-flex {
+      display: flex !important
+    }
+
+    .position-relative {
+      position: relative !important
+    }
+
+    .w-100 {
+      width: 100% !important
+    }
+
+    .justify-content-center {
+      justify-content: center !important
+    }
+
+    .justify-content-between {
+      justify-content: space-between !important
+    }
+
+    .align-items-center {
+      align-items: center !important
+    }
+
+    .my-4 {
+      margin-top: 1.5rem !important;
+      margin-bottom: 1.5rem !important
+    }
+
+    .mt-2 {
+      margin-top: .5rem !important
+    }
+
+    .mt-3 {
+      margin-top: 1rem !important
+    }
+
+    .mb-0 {
+      margin-bottom: 0 !important
+    }
+
+    .mb-2 {
+      margin-bottom: .5rem !important
+    }
+
+    .mb-4 {
+      margin-bottom: 1.5rem !important
+    }
+
+    .ms-auto {
+      margin-left: auto !important
+    }
+
+    .p-0 {
+      padding: 0 !important
+    }
+
+    .px-0 {
+      padding-right: 0 !important;
+      padding-left: 0 !important
+    }
+
+    .px-3 {
+      padding-right: 1rem !important;
+      padding-left: 1rem !important
+    }
+
+    .gap-1 {
+      gap: .25rem !important
+    }
+
+    .gap-2 {
+      gap: .5rem !important
+    }
+
+    .fs-3 {
+      font-size: calc(1.3rem + .6vw) !important
+    }
+
+    .fs-4 {
+      font-size: calc(1.275rem + .3vw) !important
+    }
+
+    .fw-bold {
+      font-weight: 700 !important
+    }
+
+    .text-center {
+      text-align: center !important
+    }
+
+    .text-white {
+      --bs-text-opacity: 1;
+      color: rgba(var(--bs-white-rgb), var(--bs-text-opacity)) !important
+    }
+
+    .rounded-0 {
+      border-radius: 0 !important
+    }
+
+    @media (min-width:1200px) {
+      .fs-3 {
+        font-size: 1.75rem !important
+      }
+
+      .fs-4 {
+        font-size: 1.5rem !important
+      }
+    }
+
+    :root {
+      --font-primary: "Roboto", sans-serif;
+      --color-primary: #101010;
+      --color-secondary: #F3F3F3;
+      --color-text: #2E2E2E;
+      --color-badge-red: #FF4B4B;
+      --color-badge-green: #18A437;
+      --color-green: #00A650
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-primary)
+    }
+
+    .mb-12 {
+      margin-bottom: 12px
+    }
+
+    .mb-60 {
+      margin-bottom: 60px
+    }
+
+    .mt-30 {
+      margin-top: 30px
+    }
+
+    .title-2 {
+      color: #231F20;
+      font-size: 18px;
+      font-weight: 500
+    }
+
+    .min-w-250 {
+      min-width: 250px
+    }
+
+    .top-bar {
+      height: 56px;
+      background: #000;
+      color: white
+    }
+
+    .side-menu {
+      position: fixed;
+      top: 0;
+      left: -280px;
+      width: 280px;
+      height: 100%;
+      background: #111;
+      color: white;
+      z-index: 1040;
+      overflow-y: auto;
+      padding-bottom: 2rem
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      visibility: hidden;
+      z-index: 1035
+    }
+
+    .menu-header {
+      padding: 1rem;
+      border-bottom: 1px solid #333;
+      font-size: 1.25rem;
+      font-weight: bold
+    }
+
+    .category-list {
+      list-style: none;
+      padding: 0;
+      margin: 0
+    }
+
+    .category-list li a {
+      display: flex;
+      align-items: center;
+      padding: 0.85rem 1.25rem;
+      color: #ddd;
+      text-decoration: none;
+      border-bottom: 1px solid #222
+    }
+
+    .has-submenu::after {
+      content: "›";
+      margin-left: auto;
+      font-size: 1.4rem;
+      opacity: 0.7
+    }
+
+    .submenu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      background: #1a1a1a;
+      max-height: 0;
+      overflow: hidden
+    }
+
+    .submenu li a {
+      padding-left: 2.4rem;
+      border-bottom: 1px solid #2a2a2a
+    }
+
+    .submenu .submenu li a {
+      padding-left: 3.6rem
+    }
+
+    .submenu .submenu .submenu li a {
+      padding-left: 4.8rem
+    }
+
+    .btn-close-white {
+      filter: invert(1)
+    }
+
+    .search-wrapper {
+      height: 40px;
+      min-width: 100%;
+      margin: 0 auto;
+      display: flex;
+      border: none;
+      border-radius: 0px;
+      overflow: hidden
+    }
+
+    .search-input {
+      flex: 1;
+      background: transparent;
+      padding: 9.5px 8px;
+      font-size: 1rem;
+      border: 1px solid #C0C0C0;
+      border-right: 0
+    }
+
+    .btn-search {
+      background: #231F20 !important;
+      border-radius: 0 !important
+    }
+
+    .btn-filter {
+      height: stretch;
+      border: none;
+      line-height: 1;
+      background-color: #E9E9E9 !important
+    }
+
+    .tab-link {
+      display: inline-block;
+      padding: 8px 10px;
+      font-size: 1rem;
+      color: #231F20;
+      text-decoration: none;
+      background: transparent;
+      border: 1px solid #231F20;
+      text-align: center
+    }
+
+    .tab-link.active {
+      background: #231F20;
+      color: #FFFFFF;
+      font-weight: 600
+    }
+
+    .see-all {
+      text-decoration: none;
+      color: #3d3d3d;
+      font-size: 14px
+    }
+
+    .form-check-input {
+      border-radius: 3px !important;
+      border-color: #000
+    }
+
+    .form-check-input:checked {
+      border-radius: 3px !important;
+      background-color: #000000 !important;
+      border-color: #4b4b4b !important;
+      background-position: center !important;
+      background-size: 80% !important
+    }
+
+    .nav-slider {
+      max-height: 42px;
+      overflow: hidden
+    }
+
+    .filter.offcanvas.offcanvas-bottom {
+      height: 70vh !important
+    }
+
+    .filter.offcanvas .offcanvas-header {
+      background-color: #171717
+    }
+
+    .filter.offcanvas .offcanvas-body {
+      background: #171717
+    }
+
+    .filter.offcanvas .dash-border-bottom {
+      border-bottom: 1px dashed #fff
+    }
+
+    .filter.offcanvas .price-labels {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px
+    }
+
+    .filter.offcanvas .price-labels span {
+      font-size: 13px;
+      font-weight: 500;
+      color: #fff
+    }
+
+    .filter.offcanvas .price-labels span.active-label {
+      color: #fff;
+      font-weight: 600
+    }
+
+    .filter.offcanvas .range-slider-container {
+      position: relative;
+      height: 36px;
+      display: flex;
+      align-items: center
+    }
+
+    .filter.offcanvas .range-track {
+      position: absolute;
+      width: 100%;
+      height: 4px;
+      background: #e0e0e0;
+      border-radius: 4px;
+      top: 50%;
+      transform: translateY(-50%)
+    }
+
+    .filter.offcanvas .range-fill {
+      position: absolute;
+      height: 4px;
+      background: #D9D9D9;
+      border-radius: 4px;
+      top: 50%;
+      transform: translateY(-50%)
+    }
+
+    .filter.offcanvas input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      position: absolute;
+      width: 100%;
+      background: transparent;
+      height: 4px
+    }
+
+    .filter.offcanvas input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      background: #fff;
+      border-radius: 50%;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25)
+    }
+
+    .filter.offcanvas input[type="range"]::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      background: #fff;
+      border-radius: 50%;
+      border: none;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25)
+    }
+
+    .filter.offcanvas .option-group {
+      margin-bottom: 32px
+    }
+
+    .filter.offcanvas .options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px
+    }
+
+    .filter.offcanvas .btn-option {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 23px;
+      border: 1px solid #dee2e6;
+      border-radius: 0px;
+      background: #DDDDDD;
+      color: #262626;
+      font-size: 14px
+    }
+
+    .filter.offcanvas .btn-option.active {
+      background: #121212;
+      color: white;
+      border-color: #fff
+    }
+
+    .filter.offcanvas .btn-color {
+      padding: 8px 23px;
+      text-transform: capitalize
+    }
+
+    .filter.offcanvas .btn-color {
+      background: #DDDDDD;
+      color: var(--color-primary)
+    }
+
+    .filter.offcanvas .btn-color.active {
+      border-color: #fff
+    }
+
+    .filter.offcanvas .manufacturer-check.form-check {
+      margin-bottom: 16px
+    }
+
+    .filter.offcanvas .manufacturer-check .form-check-input {
+      margin-bottom: 16px;
+      border: 1px solid #858585 !important
+    }
+
+    .filter.offcanvas .form-check-input {
+      border-radius: 3px !important
+    }
+
+    .filter.offcanvas .form-check-input:checked {
+      border-radius: 3px !important;
+      background-color: #FFFFFF !important;
+      border-color: #FFFFFF !important;
+      background-image: url("../../assets/img/common/check.png") !important;
+      background-position: center !important;
+      background-size: 80% !important
+    }
+
+    .filter.offcanvas .count {
+      font-size: 0.9rem;
+      color: #6c757d;
+      background: #e9ecef;
+      padding: 2px 8px;
+      border-radius: 12px;
+      min-width: 36px;
+      text-align: center
+    }
+
+    .filter.offcanvas .category-item {
+      font-size: 16px
+    }
+
+    .filter.offcanvas .category-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0;
+      font-size: 1.05rem;
+      font-weight: 500;
+      margin-bottom: 16px
+    }
+
+    .filter.offcanvas .arrow {
+      font-size: 1.1rem
+    }
+
+    .filter.offcanvas .category-title[aria-expanded="true"] .arrow {
+      transform: rotate(90deg)
+    }
+
+    .filter.offcanvas .category-title[aria-expanded="true"] {
+      margin-bottom: 10px
+    }
+
+    .filter.offcanvas .sub-list {
+      padding: 0 0px 8px 0;
+      margin-left: 24px;
+      display: none
+    }
+
+    .filter.offcanvas .sub-list.active {
+      display: block
+    }
+
+    .p-image-c {
+      overflow: hidden;
+      height: auto;
+      max-height: 172px;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .icon-container {
+      position: absolute;
+      bottom: -25px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 50px;
+      height: 50px;
+      background: #FFFFFF;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .icon-container button {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background-color: #F0F0F0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none
+    }
+
+    .p-title {
+      text-decoration: none;
+      color: #2E2E2E;
+      font-size: 12px;
+      line-height: 22px
+    }
+
+    .p-price {
+      font-size: 18px;
+      color: #1F1F1F;
+      font-weight: 500
+    }
+
+    .p-image-c img {
+      min-width: 140px
+    }
+  </style>
+
+
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+
+  <!-- Non-critical CSS (preloaded, applied via JS) -->
+  <link rel="preload" href="assets/slick-1.8.1/slick/slick.css" as="style" onload="this.rel='stylesheet'">
+  <link rel="preload" href="assets/slick-1.8.1/slick/slick-theme.css" as="style" onload="this.rel='stylesheet'">
+
+  <link rel="preload" href="assets/css/style.css" as="style" onload="this.rel='stylesheet'">
+  <link rel="preload" href="assets/css/filter.css" as="style" onload="this.rel='stylesheet'">
+  <link rel="preload" href="assets/css/home.css" as="style" onload="this.rel='stylesheet'">
+  <link rel="preload" href="assets/css/product-card.css" as="style" onload="this.rel='stylesheet'">
+  <link rel="preload" href="assets/img/home/headder.png" as="image">
+  <!-- Noscript fallback -->
+  <link rel="stylesheet" href="assets/bootstrap/bootstrap.css">
+  <noscript>
+    <link rel="stylesheet" href="assets/slick-1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="assets/slick-1.8.1/slick/slick-theme.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/filter.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <link rel="stylesheet" href="assets/css/product-card.css">
+  </noscript>
+
+</head>
+
+<body>
+
+  <!-- Top bar -->
+  <header>
+
+    <div class="container-fluid top-bar d-flex align-items-center justify-content-between px-3">
+      <button class="btn btn-link text-white fs-3 p-0" id="menuToggle" aria-label="category-bar">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 11.5V9.58333H17.25V11.5H0ZM0 6.70833V4.79167H17.25V6.70833H0ZM0 1.91667V0H17.25V1.91667H0Z"
+            fill="white" />
+        </svg>
+      </button>
+      <button class="btn btn-link text-white fs-4 p-0" aria-label="notification-bar">
+        <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M1.61514 5.83333C1.61514 4.28624 2.22972 2.80251 3.32368 1.70854C4.41764 0.614582 5.90137 0 7.44847 0C8.99557 0 10.4793 0.614582 11.5733 1.70854C12.6672 2.80251 13.2818 4.28624 13.2818 5.83333V8.97L14.8001 12.0067C14.87 12.1464 14.903 12.3017 14.896 12.4579C14.889 12.614 14.8422 12.7657 14.76 12.8986C14.6779 13.0315 14.5631 13.1413 14.4266 13.2173C14.2901 13.2934 14.1364 13.3334 13.9801 13.3333H10.6768C10.4914 14.0485 10.0738 14.6819 9.48952 15.1341C8.90522 15.5863 8.1873 15.8316 7.44847 15.8316C6.70964 15.8316 5.99172 15.5863 5.40742 15.1341C4.82311 14.6819 4.4055 14.0485 4.22014 13.3333H0.916803C0.760534 13.3334 0.606854 13.2934 0.470358 13.2173C0.333863 13.1413 0.219084 13.0315 0.136923 12.8986C0.0547626 12.7657 0.00794809 12.614 0.000926074 12.4579C-0.00609595 12.3017 0.0269077 12.1464 0.0968023 12.0067L1.61514 8.97V5.83333ZM6.00514 13.3333C6.15142 13.5867 6.36182 13.7971 6.61517 13.9433C6.86853 14.0896 7.15592 14.1666 7.44847 14.1666C7.74102 14.1666 8.02841 14.0896 8.28177 13.9433C8.53512 13.7971 8.74552 13.5867 8.8918 13.3333H6.00514ZM7.44847 1.66667C6.3434 1.66667 5.28359 2.10565 4.50219 2.88706C3.72079 3.66846 3.2818 4.72826 3.2818 5.83333V8.97C3.28179 9.22861 3.22159 9.48367 3.10597 9.715L2.13097 11.6667H12.7668L11.7918 9.715C11.6759 9.48374 11.6154 9.22868 11.6151 8.97V5.83333C11.6151 4.72826 11.1761 3.66846 10.3947 2.88706C9.61335 2.10565 8.55354 1.66667 7.44847 1.66667Z"
+            fill="white" />
+        </svg>
+      </button>
+    </div>
+    <div class="container">
+      <div class="top-search-bar d-flex gap-1 align-items-center justify-content-center mt-3">
+        <!-- Center Search -->
+        <div class="w-100">
+          <div class="search-wrapper">
+            <input type="text" class="search-input" placeholder="Search Product" aria-label="Search products">
+            <button class="btn-search btn btn-dark" type="button" aria-label="search-button"><svg width="14" height="14"
+                viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M10.4197 10.44L12.7297 12.75M12 6.375C12 7.86684 11.4074 9.29758 10.3525 10.3525C9.29758 11.4074 7.86684 12 6.375 12C4.88316 12 3.45242 11.4074 2.39752 10.3525C1.34263 9.29758 0.75 7.86684 0.75 6.375C0.75 4.88316 1.34263 3.45242 2.39752 2.39752C3.45242 1.34263 4.88316 0.75 6.375 0.75C7.86684 0.75 9.29758 1.34263 10.3525 2.39752C11.4074 3.45242 12 4.88316 12 6.375Z"
+                  stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Filter Icon -->
+        <button class="btn-filter btn btn-light d-block rounded-0 ms-auto" type="button" title="Filters"
+          data-bs-toggle="offcanvas" data-bs-target="#filterProduct" aria-label="filter button">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M19.25 9.537H6.895M2.534 9.537H0.75M2.534 9.537C2.534 8.95883 2.76368 8.40434 3.17251 7.99551C3.58134 7.58668 4.13583 7.357 4.714 7.357C5.29217 7.357 5.84666 7.58668 6.25549 7.99551C6.66432 8.40434 6.894 8.95883 6.894 9.537C6.894 10.1152 6.66432 10.6697 6.25549 11.0785C5.84666 11.4873 5.29217 11.717 4.714 11.717C4.13583 11.717 3.58134 11.4873 3.17251 11.0785C2.76368 10.6697 2.534 10.1152 2.534 9.537ZM19.25 16.144H13.502M13.502 16.144C13.502 16.7223 13.2718 17.2774 12.8628 17.6863C12.4539 18.0953 11.8993 18.325 11.321 18.325C10.7428 18.325 10.1883 18.0943 9.77951 17.6855C9.37068 17.2767 9.141 16.7222 9.141 16.144M13.502 16.144C13.502 15.5657 13.2718 15.0116 12.8628 14.6027C12.4539 14.1937 11.8993 13.964 11.321 13.964C10.7428 13.964 10.1883 14.1937 9.77951 14.6025C9.37068 15.0113 9.141 15.5658 9.141 16.144M9.141 16.144H0.75M19.25 2.93H16.145M11.784 2.93H0.75M11.784 2.93C11.784 2.35183 12.0137 1.79734 12.4225 1.38851C12.8313 0.979678 13.3858 0.75 13.964 0.75C14.2503 0.75 14.5338 0.806387 14.7983 0.915943C15.0627 1.0255 15.3031 1.18608 15.5055 1.38851C15.7079 1.59094 15.8685 1.83126 15.9781 2.09575C16.0876 2.36024 16.144 2.64372 16.144 2.93C16.144 3.21628 16.0876 3.49976 15.9781 3.76425C15.8685 4.02874 15.7079 4.26906 15.5055 4.47149C15.3031 4.67392 15.0627 4.8345 14.7983 4.94406C14.5338 5.05361 14.2503 5.11 13.964 5.11C13.3858 5.11 12.8313 4.88032 12.4225 4.47149C12.0137 4.06266 11.784 3.50817 11.784 2.93Z"
+              stroke="#363636" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="mb-5">
+    <section class="container">
+      <!-- Overlay & Side Menu -->
+      <h2 class="visually-hidden">Overlay & Side Menu</h2>
+      <div class="overlay" id="overlay"></div>
+      <div class="side-menu" id="sideMenu">
+        <div class="d-flex justify-content-between align-items-center menu-header">
+          Shop by Categories
+          <button type="button" class="btn-close btn-close-white" id="closeMenu"
+            aria-label="close Menu button"></button>
+        </div>
+
+        <ul class="category-list mt-2">
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub1">
+              Smartphones & Accessories
+            </a>
+            <ul class="submenu collapse" id="sub1">
+              <!-- Level 2 -->
+              <li>
+                <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub1-1">
+                  Latest Smartphones
+                </a>
+                <ul class="submenu collapse" id="sub1-1">
+                  <!-- Level 3 -->
+                  <li>
+                    <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub1-1-1">
+                      Flagship Series
+                    </a>
+                    <ul class="submenu collapse" id="sub1-1-1">
+                      <!-- Level 4 -->
+                      <li><a href="#">Pro Max Models</a></li>
+                      <li><a href="#">Ultra Editions</a></li>
+                      <li><a href="#">Foldable Flagships</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#">Mid-range 5G</a></li>
+                  <li><a href="#">Budget Kings</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Cases & Covers</a></li>
+              <li>
+                <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub1-2">
+                  Chargers
+                </a>
+                <ul class="submenu collapse" id="sub1-2">
+                  <li><a href="#">Fast Chargers 65W+</a></li>
+                  <li><a href="#">Wireless Chargers</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub2">
+              Smart Home & Security
+            </a>
+            <ul class="submenu collapse" id="sub2">
+              <li><a href="#">Security Cameras</a></li>
+              <li>
+                <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub2-1">
+                  Smart Locks
+                </a>
+                <ul class="submenu collapse" id="sub2-1">
+                  <li>
+                    <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub2-1-1">
+                      Fingerprint + App
+                    </a>
+                    <ul class="submenu collapse" id="sub2-1-1">
+                      <li><a href="#">Wi-Fi Models</a></li>
+                      <li><a href="#">Bluetooth Only</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#">Keypad Entry</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Smart Lights</a></li>
+            </ul>
+          </li>
+
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub3">
+              Wearables & Fitness
+            </a>
+            <ul class="submenu collapse" id="sub3">
+              <li><a href="#">Smartwatches</a></li>
+              <li><a href="#">Fitness Bands</a></li>
+            </ul>
+          </li>
+
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub4">
+              Gaming & Entertainment
+            </a>
+            <ul class="submenu collapse" id="sub4">
+              <li><a href="#">Consoles & Handhelds</a></li>
+              <li><a href="#">VR Headsets</a></li>
+            </ul>
+          </li>
+
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub5">
+              Laptop & Computer Gadgets
+            </a>
+            <ul class="submenu collapse" id="sub5">
+              <li><a href="#">Laptops 2025-2026</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#">Popular Deals</a></li>
+          <li><a href="#">New Arrivals</a></li>
+        </ul>
+      </div>
+
+       <!-- Bottom Filter Offcanvas (slides up from bottom) -->
+      <div class="filter offcanvas offcanvas-bottom" tabindex="-1" id="filterProduct">
+        <div class="offcanvas-header text-white">
+          <h2 class="offcanvas-title" id="filterOffcanvasLabel">Filter By</h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+            aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body text-white">
+          <form action="invoice.html" id="filter" method="get">
+            <div class="">
+              <p>Category</p>
+              <!-- Category 1 - Expanded -->
+              <div class="category-item">
+                <div class="category-title" aria-expanded="true" role="button" tabindex="0">
+                  <span class="arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M4.7666 14.068C4.59993 13.9013 4.5166 13.704 4.5166 13.476C4.5166 13.2484 4.59993 13.0513 4.7666 12.8846L9.64994 8.0013L4.74993 3.1013C4.59438 2.94575 4.5166 2.7513 4.5166 2.51797C4.5166 2.28464 4.59993 2.08464 4.7666 1.91797C4.93327 1.7513 5.1306 1.66797 5.3586 1.66797C5.58616 1.66797 5.78327 1.7513 5.94993 1.91797L11.5499 7.53464C11.6166 7.6013 11.6639 7.67352 11.6919 7.7513C11.7195 7.82908 11.7333 7.91241 11.7333 8.0013C11.7333 8.09019 11.7195 8.17352 11.6919 8.2513C11.6639 8.32908 11.6166 8.4013 11.5499 8.46797L5.93327 14.0846C5.77771 14.2402 5.58616 14.318 5.3586 14.318C5.1306 14.318 4.93327 14.2346 4.7666 14.068Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                  <span>Laptops </span>
+                </div>
+                <div class="sub-list active">
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad" id="ctype_ipad1">
+                    <label class="form-check-label" for="ctype_ipad1">
+                      iPads <span class="count">20</span>
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="pad_mini"
+                      id="ctype_pad_mini1">
+                    <label class="form-check-label" for="ctype_pad_mini1">
+                      Pad Mini
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad_pro"
+                      id="ctype_ipad_pro1" checked>
+                    <label class="form-check-label" for="ctype_ipad_pro1">
+                      iPad Pro
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Other categories (collapsed by default) -->
+              <div class="category-item">
+                <div class="category-title" aria-expanded="false" role="button" tabindex="0">
+                  <span class="arrow">
+                    <span class="arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          d="M4.7666 14.068C4.59993 13.9013 4.5166 13.704 4.5166 13.476C4.5166 13.2484 4.59993 13.0513 4.7666 12.8846L9.64994 8.0013L4.74993 3.1013C4.59438 2.94575 4.5166 2.7513 4.5166 2.51797C4.5166 2.28464 4.59993 2.08464 4.7666 1.91797C4.93327 1.7513 5.1306 1.66797 5.3586 1.66797C5.58616 1.66797 5.78327 1.7513 5.94993 1.91797L11.5499 7.53464C11.6166 7.6013 11.6639 7.67352 11.6919 7.7513C11.7195 7.82908 11.7333 7.91241 11.7333 8.0013C11.7333 8.09019 11.7195 8.17352 11.6919 8.2513C11.6639 8.32908 11.6166 8.4013 11.5499 8.46797L5.93327 14.0846C5.77771 14.2402 5.58616 14.318 5.3586 14.318C5.1306 14.318 4.93327 14.2346 4.7666 14.068Z"
+                          fill="white" />
+                      </svg>
+                    </span>
+                  </span>
+                  <span>Laptops & Tablets <span class="count">(20)</span></span>
+                </div>
+                <div class="sub-list">
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad" id="ctype_ipad2">
+                    <label class="form-check-label" for="ctype_ipad2">
+                      iPads
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="pad_mini"
+                      id="ctype_pad_mini2">
+                    <label class="form-check-label" for="ctype_pad_mini2">
+                      Pad Mini
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad_pro"
+                      id="ctype_ipad_pro2" checked>
+                    <label class="form-check-label" for="ctype_ipad_pro2">
+                      iPad Pro
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="category-item">
+                <div class="category-title" aria-expanded="false" role="button" tabindex="0">
+                  <span class="arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M4.7666 14.068C4.59993 13.9013 4.5166 13.704 4.5166 13.476C4.5166 13.2484 4.59993 13.0513 4.7666 12.8846L9.64994 8.0013L4.74993 3.1013C4.59438 2.94575 4.5166 2.7513 4.5166 2.51797C4.5166 2.28464 4.59993 2.08464 4.7666 1.91797C4.93327 1.7513 5.1306 1.66797 5.3586 1.66797C5.58616 1.66797 5.78327 1.7513 5.94993 1.91797L11.5499 7.53464C11.6166 7.6013 11.6639 7.67352 11.6919 7.7513C11.7195 7.82908 11.7333 7.91241 11.7333 8.0013C11.7333 8.09019 11.7195 8.17352 11.6919 8.2513C11.6639 8.32908 11.6166 8.4013 11.5499 8.46797L5.93327 14.0846C5.77771 14.2402 5.58616 14.318 5.3586 14.318C5.1306 14.318 4.93327 14.2346 4.7666 14.068Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                  <span>Laptop Accessories <span class="count">(20)</span></span>
+                </div>
+                <div class="sub-list">
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad" id="ctype_ipad3">
+                    <label class="form-check-label" for="ctype_ipad3">
+                      iPads
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="pad_mini"
+                      id="ctype_pad_mini3">
+                    <label class="form-check-label" for="ctype_pad_mini3">
+                      Pad Mini
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad_pro"
+                      id="ctype_ipad_pro3" checked>
+                    <label class="form-check-label" for="ctype_ipad_pro3">
+                      iPad Pro
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="category-item">
+                <div class="category-title" aria-expanded="false" role="button" tabindex="0">
+                  <span class="arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M4.7666 14.068C4.59993 13.9013 4.5166 13.704 4.5166 13.476C4.5166 13.2484 4.59993 13.0513 4.7666 12.8846L9.64994 8.0013L4.74993 3.1013C4.59438 2.94575 4.5166 2.7513 4.5166 2.51797C4.5166 2.28464 4.59993 2.08464 4.7666 1.91797C4.93327 1.7513 5.1306 1.66797 5.3586 1.66797C5.58616 1.66797 5.78327 1.7513 5.94993 1.91797L11.5499 7.53464C11.6166 7.6013 11.6639 7.67352 11.6919 7.7513C11.7195 7.82908 11.7333 7.91241 11.7333 8.0013C11.7333 8.09019 11.7195 8.17352 11.6919 8.2513C11.6639 8.32908 11.6166 8.4013 11.5499 8.46797L5.93327 14.0846C5.77771 14.2402 5.58616 14.318 5.3586 14.318C5.1306 14.318 4.93327 14.2346 4.7666 14.068Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                  <span>E-Book Readers <span class="count">(20)</span></span>
+                </div>
+                <div class="sub-list">
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad" id="ctype_ipad4">
+                    <label class="form-check-label" for="ctype_ipad4">
+                      iPads
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="pad_mini"
+                      id="ctype_pad_mini4">
+                    <label class="form-check-label" for="ctype_pad_mini4">
+                      Pad Mini
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad_pro"
+                      id="ctype_ipad_pro4" checked>
+                    <label class="form-check-label" for="ctype_ipad_pro4">
+                      iPad Pro
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="category-item">
+                <div class="category-title" aria-expanded="false" role="button" tabindex="0">
+                  <span class="arrow"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M4.7666 14.068C4.59993 13.9013 4.5166 13.704 4.5166 13.476C4.5166 13.2484 4.59993 13.0513 4.7666 12.8846L9.64994 8.0013L4.74993 3.1013C4.59438 2.94575 4.5166 2.7513 4.5166 2.51797C4.5166 2.28464 4.59993 2.08464 4.7666 1.91797C4.93327 1.7513 5.1306 1.66797 5.3586 1.66797C5.58616 1.66797 5.78327 1.7513 5.94993 1.91797L11.5499 7.53464C11.6166 7.6013 11.6639 7.67352 11.6919 7.7513C11.7195 7.82908 11.7333 7.91241 11.7333 8.0013C11.7333 8.09019 11.7195 8.17352 11.6919 8.2513C11.6639 8.32908 11.6166 8.4013 11.5499 8.46797L5.93327 14.0846C5.77771 14.2402 5.58616 14.318 5.3586 14.318C5.1306 14.318 4.93327 14.2346 4.7666 14.068Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                  <span>Tablet Accessories <span class="count">(20)</span></span>
+                </div>
+                <div class="sub-list">
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad" id="ctype_ipad5">
+                    <label class="form-check-label" for="ctype_ipad5">
+                      iPads
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="pad_mini"
+                      id="ctype_pad_mini5">
+                    <label class="form-check-label" for="ctype_pad_mini5">
+                      Pad Mini
+                    </label>
+                  </div>
+
+                  <div class="form-check manufacturer-check">
+                    <input class="form-check-input" type="checkbox" name="category[]" value="ipad_pro"
+                      id="ctype_ipad_pro5" checked>
+                    <label class="form-check-label" for="ctype_ipad_pro5">
+                      iPad Pro
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="dash-border-bottom my-4"></div>
+
+            <div class="price-filter-card">
+              <p class="">Filter Price</p>
+              <div class="price-labels">
+                <span class="active-label" id="labelMin">100tk</span>
+                <span id="labelMax">700tk</span>
+              </div>
+              <div class="range-slider-container">
+                <div class="range-track"></div>
+                <div class="range-fill" id="rangeFill"></div>
+                <input type="range" id="rangeMin" min="0" max="1000" value="100" step="10">
+                <input type="range" id="rangeMax" min="0" max="1000" value="700" step="10">
+              </div>
+            </div>
+            <div class="dash-border-bottom my-4"></div>
+            <div class="option-group">
+              <p>Size</p>
+              <div class="options">
+                <div class="btn-option" data-value="40">40</div>
+                <div class="btn-option active" data-value="41">41</div>
+                <div class="btn-option" data-value="42">42</div>
+                <div class="btn-option" data-value="43">43</div>
+                <div class="btn-option" data-value="44">44</div>
+                <div class="btn-option" data-value="45">45</div>
+              </div>
+            </div>
+
+            <div class="dash-border-bottom my-4"></div>
+
+            <div class="option-group">
+              <p>Color</p>
+              <div class="options">
+                <div class="btn-option btn-color active">Blue</div>
+                <div class="btn-option btn-color">Yellow</div>
+                <div class="btn-option btn-color">Purple</div>
+                <div class="btn-option btn-color">Brown</div>
+                <div class="btn-option btn-color">Red</div>
+              </div>
+            </div>
+
+            <div class="dash-border-bottom my-4"></div>
+
+            <!-- Manufacturer -->
+            <div>
+              <p class="fw-bold">Manufacturer</p>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="manufacturer[]" value="apple"
+                  id="manufacturer_apple">
+                <label class="form-check-label" for="manufacturer_apple">
+                  Apple <span class="count">20</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="manufacturer[]" value="xiaomi"
+                  id="manufacturer_xiaomi">
+                <label class="form-check-label" for="manufacturer_xiaomi">
+                  Xiaomi <span class="count">10</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="manufacturer[]" value="amazon"
+                  id="manufacturer_amazon" checked>
+                <label class="form-check-label" for="manufacturer_amazon">
+                  Amazon <span class="count">2</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="manufacturer[]" value="onyx"
+                  id="manufacturer_onyx">
+                <label class="form-check-label" for="manufacturer_onyx">
+                  Onyx <span class="count">55</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="manufacturer[]" value="generic"
+                  id="manufacturer_generic">
+                <label class="form-check-label" for="manufacturer_generic">
+                  Generic <span class="count">20</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="dash-border-bottom my-4"></div>
+
+            <!-- Type -->
+            <div>
+              <p class="fw-bold">Type</p>
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="type[]" value="ipad" id="type_ipad">
+                <label class="form-check-label" for="type_ipad">
+                  iPads <span class="count">20</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="type[]" value="pad_mini" id="type_pad_mini">
+                <label class="form-check-label" for="type_pad_mini">
+                  Pad Mini <span class="count">10</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="type[]" value="ipad_pro" id="type_ipad_pro"
+                  checked>
+                <label class="form-check-label" for="type_ipad_pro">
+                  iPad Pro <span class="count">2</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="type[]" value="ipad_air" id="type_ipad_air">
+                <label class="form-check-label" for="type_ipad_air">
+                  iPad Air <span class="count">55</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="type[]" value="macbook_air" id="type_macbook_air">
+                <label class="form-check-label" for="type_macbook_air">
+                  MacBook Air <span class="count">20</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="dash-border-bottom my-4"></div>
+
+            <!-- Storage Capacity -->
+            <div>
+              <p class="fw-bold">Storage Capacity</p>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="storage[]" value="32" id="storage_32">
+                <label class="form-check-label" for="storage_32">
+                  32 GB <span class="count">20</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="storage[]" value="64" id="storage_64">
+                <label class="form-check-label" for="storage_64">
+                  64 GB <span class="count">10</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="storage[]" value="128" id="storage_128" checked>
+                <label class="form-check-label" for="storage_128">
+                  128 GB <span class="count">2</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="storage[]" value="256" id="storage_256">
+                <label class="form-check-label" for="storage_256">
+                  256 GB <span class="count">55</span>
+                </label>
+              </div>
+
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" name="storage[]" value="512" id="storage_512">
+                <label class="form-check-label" for="storage_512">
+                  512 GB <span class="count">20</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="dash-border-bottom my-4"></div>
+            <!-- Rating -->
+            <div>
+              <p class="fw-bold">Rating</p>
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" id="rating5">
+                <label class="form-check-label d-flex align-items-center gap-2" for="rating5">
+                  <!-- Stars -->
+                  <span class="d-flex align-items-center">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                  </span>
+                  <span class="">and above</span> <span class="count">20</span></label>
+              </div>
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" id="rating4">
+                <label class="form-check-label d-flex align-items-center gap-2" for="rating4">
+                  <!-- Stars -->
+                  <span class="d-flex align-items-center">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+
+                  </span>
+                  <span class="">and above</span> <span class="count">20</span></label>
+              </div>
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" id="rating3">
+                <label class="form-check-label d-flex align-items-center gap-2" for="rating3">
+                  <!-- Stars -->
+                  <span class="d-flex align-items-center">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+
+                  </span>
+                  <span class="">and above</span> <span class="count">20</span></label>
+              </div>
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" id="rating2">
+                <label class="form-check-label d-flex align-items-center gap-2" for="rating2">
+                  <!-- Stars -->
+                  <span class="d-flex align-items-center">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+
+                  </span>
+                  <span class="">and above</span> <span class="count">20</span></label>
+              </div>
+              <div class="form-check manufacturer-check">
+                <input class="form-check-input" type="checkbox" id="rating1">
+                <label class="form-check-label d-flex align-items-center gap-2" for="rating1">
+                  <!-- Stars -->
+                  <span class="d-flex align-items-center">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M5.90016 11.8833L8.00016 10.6167L10.1002 11.9L9.55016 9.5L11.4002 7.9L8.96683 7.68333L8.00016 5.41667L7.0335 7.66667L4.60016 7.88333L6.45016 9.5L5.90016 11.8833ZM3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                        fill="white" />
+                    </svg>
+
+                  </span>
+                  <span class="">and above</span> <span class="count">20</span></label>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="container">
+      <!-- header nav -->
+      <h2 class="visually-hidden">header nav</h2>
+      <div class="nav-slider mt-3 mb-12">
+        <div class="">
+          <a href="/" class="tab-link active">Home</a>
+        </div>
+        <div class="">
+          <a href="#" class="tab-link">New</a>
+        </div>
+        <div class="">
+          <a href="#" class="tab-link">Clearance</a>
+        </div>
+        <div class="">
+          <a href="#" class="tab-link">sale</a>
+        </div>
+        <div class="">
+          <a href="#" class="tab-link">popular</a>
+        </div>
+        <div class="">
+          <a href="#" class="tab-link">About us</a>
+        </div>
+        <div class="">
+          <a href="#" class="tab-link">Help Center</a>
+        </div>
+      </div>
+
+      <div class="header mb-4">
+        <img src="assets/img/home/headder.png" fetchpriority="high" width="220" height="120"
+          class="img-fluid object-fit-cover w-100 min-w-250" alt="">
+      </div>
+    </section>
+    <!-- Hot Deals -->
+    <section class="container">
+      <div class="d-flex justify-content-between align-items-center mb-2">
+        <h2 class="title-2 mb-0">Hot Deals</h2>
+        <a href="" class="see-all">See All</a>
+      </div>
+
+      <div class="row row-cols-2 g-3 px-0">
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" fetchpriority="high" width="71" height="71"
+                class="img-fluid object-fit-cover w-100" alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mt-30 mb-60">
+      <div class="">
+        <h2 class="visually-hidden">Youtube video player</h2>
+        <iframe style="min-height: 174px; width: 100%;" loading="lazy"
+          src="https://www.youtube-nocookie.com/embed/meksL26ZXgU?si=mJovF9U8JtND3uPw" title="YouTube video player"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+    <section class="container">
+      <div class="d-flex gap-2 mb-3">
+        <div class="">
+          <a href="#" class="tab-link active">Home</a>
+        </div>
+        <div class="">
+          <a href="#" class="tab-link">New</a>
+        </div>
+        <div class="">
+          <a href="#" class="tab-link">Clearance</a>
+        </div>
+      </div>
+
+      <div class="row row-cols-2 g-3 px-0">
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mt-5">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="title-2 mb-0">Special products</h2>
+        <a href="" class="see-all">See All</a>
+      </div>
+
+      <div class="mb-2">
+        <a href="#" class="sp-card d-flex">
+          <div class="image-container">
+            <img src="assets/img/sprcial-product/p-image.png" height="81" width="80" class="img-fluid"
+              alt="MacBook Air M1">
+          </div>
+          <div class="product-info">
+            <h2 class="product-specs">
+              Apple 13-inch MacBook Air 2020 M1<br>8GB RAM 256GB SSD
+            </h2>
+            <h2 class="price">15,000tk</h2>
+          </div>
+        </a>
+      </div>
+      <div class="mb-2">
+        <a href="#" class="sp-card d-flex">
+          <div class="image-container">
+            <img src="assets/img/sprcial-product/p-image.png" height="81" width="80" class="img-fluid"
+              alt="MacBook Air M1">
+          </div>
+          <div class="product-info">
+            <h2 class="product-specs">
+              Apple 13-inch MacBook Air 2020 M1<br>8GB RAM 256GB SSD
+            </h2>
+            <h2 class="price">15,000tk</h2>
+          </div>
+        </a>
+      </div>
+
+    </section>
+
+    <section class="container mt-30">
+      <div class="brand-head">
+        <h2 class="title-2 mb-0">Brands</h2>
+      </div>
+      <div class="brand-container">
+        <div class="brand-slider">
+          <div class="">
+            <img src="assets/img/brands/Apple.png" height="54" width="54" class="img-fluid" alt="">
+          </div>
+          <div class="">
+            <img src="assets/img/brands/Canon.png" height="54" width="54" class="img-fluid" alt="">
+          </div>
+          <div class="">
+            <img src="assets/img/brands/Sony.png" height="54" width="54" class="img-fluid" alt="">
+          </div>
+          <div class="">
+            <img src="assets/img/brands/OnePlus.png" height="54" width="54" class="img-fluid" alt="">
+          </div>
+          <div class="">
+            <img src="assets/img/brands/Bose.png" height="54" width="54" class="img-fluid" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mt-30">
+      <div class="brand-head mb-3">
+        <h2 class="title-2 mb-0">Popular Categories</h2>
+      </div>
+      <div class="">
+        <div class="popular-cat-slider">
+          <div class="popular-slide">
+            <div class="image-container">
+              <img src="assets/img/popular-cat/ri_apple-line.svg" height="53" width="53" class="img-fluid" alt="">
+            </div>
+            <p>Apple Gadgets</p>
+          </div>
+          <div class="popular-slide">
+            <div class="image-container">
+              <img src="assets/img/popular-cat/ant-design_audio-outlined.svg" height="38" width="38" class="img-fluid"
+                alt="">
+            </div>
+            <p>Audio/Video Gadgets</p>
+          </div>
+          <div class="popular-slide">
+            <div class="image-container">
+              <img src="assets/img/popular-cat/material-symbols_bluetooth.svg" height="24" width="24" class="img-fluid"
+                alt="">
+            </div>
+            <p>Bluetooth Gadgets</p>
+          </div>
+          <div class="popular-slide">
+            <div class="image-container">
+              <img src="assets/img/popular-cat/carbon_pause-future.svg" width="24" height="24" class="img-fluid" alt="">
+            </div>
+            <p>Future Gadgets</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container mt-30">
+      <div class="support ">
+        <div class="row row-cols-2 g-3">
+          <div class="col">
+            <div class="d-flex align-items-start gap-2">
+              <div class="img-container">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M8 12H16M16 12L13 9M16 12L13 15M3 11C3.19722 11 3.39004 11.0584 3.5542 11.1677C3.71835 11.277 3.84652 11.4324 3.92257 11.6144C3.99863 11.7963 4.01917 11.9967 3.98163 12.1904C3.94409 12.384 3.85013 12.5622 3.71157 12.7025C3.57302 12.8429 3.39605 12.9391 3.20294 12.9792C3.00982 13.0192 2.80918 13.0013 2.62624 12.9276C2.4433 12.8539 2.28624 12.7277 2.17481 12.565C2.06338 12.4023 2.00256 12.2102 2 12.013C2 11.7478 2.10536 11.4934 2.29289 11.3059C2.48043 11.1184 2.73478 11.013 3 11.013V11ZM21 11C21.1972 11 21.39 11.0584 21.5542 11.1677C21.7184 11.277 21.8465 11.4324 21.9226 11.6144C21.9986 11.7963 22.0192 11.9967 21.9816 12.1904C21.9441 12.384 21.8501 12.5622 21.7116 12.7025C21.573 12.8429 21.3961 12.9391 21.2029 12.9792C21.0098 13.0192 20.8092 13.0013 20.6262 12.9276C20.4433 12.8539 20.2862 12.7277 20.1748 12.565C20.0634 12.4023 20.0026 12.2102 20 12.013C20 11.7478 20.1054 11.4934 20.2929 11.3059C20.4804 11.1184 20.7348 11.013 21 11.013V11Z"
+                    stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="content">
+                <h2 class="title-6 mb-1">
+                  BRAND NEW ORIGINAL
+                </h2>
+                <p>Top Products, Great Quality+</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="d-flex align-items-start gap-2 w-fit-content ms-auto">
+              <div class="img-container">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6.5 4L3 7L6.5 10.5" stroke="#333333" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <path d="M3 7H14.497C17.9385 7 20.861 9.81 20.995 13.25C21.137 16.885 18.1335 20 14.497 20H5.999"
+                    stroke="#333333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+
+              </div>
+              <div class="content">
+                <h2 class="title-6 mb-1">
+                  RETURN IN 30 DAYS </h2>
+                <p>Shop with confidence</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="d-flex align-items-start gap-2">
+              <div class="img-container">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M21 8.00088C21.5304 8.00088 22.0391 8.21159 22.4142 8.58666C22.7893 8.96174 23 9.47044 23 10.0009V14.0009C23 14.5313 22.7893 15.04 22.4142 15.4151C22.0391 15.7902 21.5304 16.0009 21 16.0009H19.938C19.6942 17.9342 18.7533 19.7121 17.2917 21.0009C15.8302 22.2897 13.9486 23.0008 12 23.0009V21.0009C13.5913 21.0009 15.1174 20.3687 16.2426 19.2435C17.3679 18.1183 18 16.5922 18 15.0009V9.00088C18 7.40958 17.3679 5.88345 16.2426 4.75824C15.1174 3.63302 13.5913 3.00088 12 3.00088C10.4087 3.00088 8.88258 3.63302 7.75736 4.75824C6.63214 5.88345 6 7.40958 6 9.00088V16.0009H3C2.46957 16.0009 1.96086 15.7902 1.58579 15.4151C1.21071 15.04 1 14.5313 1 14.0009V10.0009C1 9.47044 1.21071 8.96174 1.58579 8.58666C1.96086 8.21159 2.46957 8.00088 3 8.00088H4.062C4.30603 6.06777 5.24708 4.29015 6.70857 3.00155C8.17007 1.71296 10.0516 1.00195 12 1.00195C13.9484 1.00195 15.8299 1.71296 17.2914 3.00155C18.7529 4.29015 19.694 6.06777 19.938 8.00088H21ZM7.76 15.7859L8.82 14.0899C9.77308 14.6869 10.8754 15.0027 12 15.0009C13.1246 15.0027 14.2269 14.6869 15.18 14.0899L16.24 15.7859C14.9693 16.582 13.4995 17.0032 12 17.0009C10.5005 17.0032 9.03072 16.5821 7.76 15.7859Z"
+                    fill="#333333" />
+                </svg>
+
+              </div>
+              <div class="content">
+                <h2 class="title-6 mb-1">
+                  7/24 CUSTOMER SERVICE </h2>
+                <p>Reply within 24 working hours</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="d-flex align-items-start gap-2 w-fit-content ms-auto">
+              <div class="img-container">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M6 20C5.16667 20 4.45833 19.7083 3.875 19.125C3.29167 18.5417 3 17.8333 3 17H1V6C1 5.45 1.196 4.979 1.588 4.587C1.98 4.195 2.45067 3.99934 3 4H17V8H20L23 12V17H21C21 17.8333 20.7083 18.5417 20.125 19.125C19.5417 19.7083 18.8333 20 18 20C17.1667 20 16.4583 19.7083 15.875 19.125C15.2917 18.5417 15 17.8333 15 17H9C9 17.8333 8.70833 18.5417 8.125 19.125C7.54167 19.7083 6.83333 20 6 20ZM6 18C6.28333 18 6.521 17.904 6.713 17.712C6.905 17.52 7.00067 17.2827 7 17C7 16.7167 6.904 16.479 6.712 16.287C6.52 16.095 6.28267 15.9993 6 16C5.71667 16 5.479 16.096 5.287 16.288C5.095 16.48 4.99933 16.7173 5 17C5 17.2833 5.096 17.521 5.288 17.713C5.48 17.905 5.71733 18.0007 6 18ZM3 15H3.8C4.08333 14.7 4.40833 14.4583 4.775 14.275C5.14167 14.0917 5.55 14 6 14C6.45 14 6.85833 14.0917 7.225 14.275C7.59167 14.4583 7.91667 14.7 8.2 15H15V6H3V15ZM18 18C18.2833 18 18.521 17.904 18.713 17.712C18.905 17.52 19.0007 17.2827 19 17C19 16.7167 18.904 16.479 18.712 16.287C18.52 16.095 18.2827 15.9993 18 16C17.7167 16 17.479 16.096 17.287 16.288C17.095 16.48 16.9993 16.7173 17 17C17 17.2833 17.096 17.521 17.288 17.713C17.48 17.905 17.7173 18.0007 18 18ZM17 13H21.25L19 10H17V13Z"
+                    fill="#333333" />
+                </svg>
+              </div>
+              <div class="content">
+                <h2 class="title-6 mb-1">
+                  FREE SHIPPING </h2>
+                <p>No Any hidden fee</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mt-30">
+      <h2 class="visually-hidden">Subscribe Now</h2>
+      <div class="search-wrapper">
+        <input type="text" class="search-input" placeholder="Enter your Email address" aria-label="Search products">
+        <button class="btn-search btn btn-dark" type="button">
+          Subscribe Now
+        </button>
+      </div>
+    </section>
+
+    <section class="container mt-30">
+      <div class="row row-cols-2 g-3 px-0">
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="p-card">
+          <div class="position-relative mb-4">
+            <div class="p-image-c">
+              <img src="assets/img/product/1.png" width="71" height="71" class="img-fluid object-fit-cover w-100"
+                alt="">
+            </div>
+            <div class="">
+              <div class="icon-container">
+                <button aria-label="add to cart icon">
+                  <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M14.4191 12.0555C15.1145 12.0555 15.7265 11.6753 16.0418 11.1004L19.3614 5.08238C19.4396 4.94183 19.4797 4.78331 19.4777 4.6225C19.4758 4.4617 19.4319 4.30418 19.3504 4.16555C19.2689 4.02691 19.1527 3.91196 19.0131 3.83206C18.8735 3.75216 18.7155 3.71009 18.5547 3.71001H4.83106L3.95943 1.85547H0.927246V3.71001H2.78179L6.11997 10.748L4.86815 13.0106C4.19125 14.2531 5.08143 15.7646 6.49088 15.7646H17.6182V13.91H6.49088L7.51088 12.0555H14.4191ZM5.71197 5.56456H16.9783L14.4191 10.2009H7.90961L5.71197 5.56456ZM6.49088 16.6918C5.47088 16.6918 4.64561 17.5264 4.64561 18.5464C4.64561 19.5664 5.47088 20.4009 6.49088 20.4009C7.51088 20.4009 8.34543 19.5664 8.34543 18.5464C8.34543 17.5264 7.51088 16.6918 6.49088 16.6918ZM15.7636 16.6918C14.7436 16.6918 13.9183 17.5264 13.9183 18.5464C13.9183 19.5664 14.7436 20.4009 15.7636 20.4009C16.7836 20.4009 17.6182 19.5664 17.6182 18.5464C17.6182 17.5264 16.7836 16.6918 15.7636 16.6918Z"
+                      fill="#231F20" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="text-center">
+            <a href="product-details.html" class="p-title">The Woven Sweet D..</a>
+            <h2 class="p-price mb-0">$200</h2>
+            <div class="">
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+              <span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M3.8835 14.6667L4.96683 9.98333L1.3335 6.83333L6.1335 6.41667L8.00016 2L9.86683 6.41667L14.6668 6.83333L11.0335 9.98333L12.1168 14.6667L8.00016 12.1833L3.8835 14.6667Z"
+                    fill="#B3B3B3" />
+                </svg>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+  <footer class="pt-5">
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav navbar navbar-dark p-0">
+      <div class="container justify-content-around px-0 py-0 my-0">
+        <!-- Home -->
+        <a class="nav-link active" aria-label="Home" href="/index.html">
+          <span>
+            <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 19.375H6.25V13.125C6.25 12.7708 6.37 12.4742 6.61 12.235C6.85 11.9958 7.14667 11.8758 7.5 11.875H12.5C12.8542 11.875 13.1512 11.995 13.3912 12.235C13.6312 12.475 13.7508 12.7717 13.75 13.125V19.375H17.5V8.125L10 2.5L2.5 8.125V19.375ZM0 19.375V8.125C0 7.72917 0.0887498 7.35417 0.26625 7C0.44375 6.64583 0.688333 6.35417 1 6.125L8.5 0.5C8.9375 0.166667 9.4375 0 10 0C10.5625 0 11.0625 0.166667 11.5 0.5L19 6.125C19.3125 6.35417 19.5575 6.64583 19.735 7C19.9125 7.35417 20.0008 7.72917 20 8.125V19.375C20 20.0625 19.755 20.6512 19.265 21.1412C18.775 21.6312 18.1867 21.8758 17.5 21.875H12.5C12.1458 21.875 11.8492 21.755 11.61 21.515C11.3708 21.275 11.2508 20.9783 11.25 20.625V14.375H8.75V20.625C8.75 20.9792 8.63 21.2762 8.39 21.5162C8.15 21.7562 7.85333 21.8758 7.5 21.875H2.5C1.8125 21.875 1.22417 21.6304 0.735 21.1412C0.245833 20.6521 0.000833333 20.0633 0 19.375Z"
+                fill="white" />
+            </svg>
+          </span>
+        </a>
+        <!-- Cart -->
+        <a class="nav-link" aria-label="Cart" href="#">
+          <span>
+            <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M18.1875 13.75C19.125 13.75 19.95 13.2375 20.375 12.4625L24.85 4.35C24.9553 4.16053 25.0094 3.94684 25.0068 3.73007C25.0042 3.5133 24.945 3.30096 24.8352 3.11408C24.7253 2.92719 24.5686 2.77223 24.3804 2.66452C24.1923 2.55682 23.9793 2.50011 23.7625 2.5H5.2625L4.0875 0H0V2.5H2.5L7 11.9875L5.3125 15.0375C4.4 16.7125 5.6 18.75 7.5 18.75H22.5V16.25H7.5L8.875 13.75H18.1875ZM6.45 5H21.6375L18.1875 11.25H9.4125L6.45 5ZM7.5 20C6.125 20 5.0125 21.125 5.0125 22.5C5.0125 23.875 6.125 25 7.5 25C8.875 25 10 23.875 10 22.5C10 21.125 8.875 20 7.5 20ZM20 20C18.625 20 17.5125 21.125 17.5125 22.5C17.5125 23.875 18.625 25 20 25C21.375 25 22.5 23.875 22.5 22.5C22.5 21.125 21.375 20 20 20Z"
+                fill="white" />
+            </svg>
+          </span>
+        </a>
+        <!-- Wishlist / Heart -->
+        <a class="nav-link" aria-label="Wishlist" href="#">
+          <span>
+            <svg width="25" height="23" viewBox="0 0 25 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12.5 22.9375L10.6875 21.3125C8.58333 19.4167 6.84375 17.7813 5.46875 16.4063C4.09375 15.0313 3 13.7967 2.1875 12.7025C1.375 11.6083 0.8075 10.6033 0.485 9.6875C0.1625 8.77167 0.000833333 7.83417 0 6.875C0 4.91667 0.65625 3.28125 1.96875 1.96875C3.28125 0.65625 4.91667 0 6.875 0C7.95833 0 8.98959 0.229167 9.96875 0.6875C10.9479 1.14583 11.7917 1.79167 12.5 2.625C13.2083 1.79167 14.0521 1.14583 15.0313 0.6875C16.0104 0.229167 17.0417 0 18.125 0C20.0833 0 21.7188 0.65625 23.0313 1.96875C24.3438 3.28125 25 4.91667 25 6.875C25 7.83333 24.8388 8.77083 24.5163 9.6875C24.1938 10.6042 23.6258 11.6092 22.8125 12.7025C21.9992 13.7958 20.9054 15.0304 19.5313 16.4063C18.1571 17.7821 16.4175 19.4175 14.3125 21.3125L12.5 22.9375ZM12.5 19.5625C14.5 17.7708 16.1458 16.2346 17.4375 14.9538C18.7292 13.6729 19.75 12.5583 20.5 11.61C21.25 10.6617 21.7708 9.8175 22.0625 9.0775C22.3542 8.3375 22.5 7.60333 22.5 6.875C22.5 5.625 22.0833 4.58333 21.25 3.75C20.4167 2.91667 19.375 2.5 18.125 2.5C17.1458 2.5 16.2396 2.77583 15.4063 3.3275C14.5729 3.87917 14 4.5825 13.6875 5.4375H11.3125C11 4.58333 10.4271 3.88042 9.59375 3.32875C8.76042 2.77708 7.85417 2.50083 6.875 2.5C5.625 2.5 4.58333 2.91667 3.75 3.75C2.91667 4.58333 2.5 5.625 2.5 6.875C2.5 7.60417 2.64583 8.33875 2.9375 9.07875C3.22917 9.81875 3.75 10.6625 4.5 11.61C5.25 12.5575 6.27083 13.6721 7.5625 14.9538C8.85417 16.2354 10.5 17.7717 12.5 19.5625Z"
+                fill="white" />
+            </svg>
+          </span>
+        </a>
+        <!-- Profile / User -->
+        <a class="nav-link" aria-label="Profile" href="#">
+          <span>
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M1 18.5C1 17.1739 1.52678 15.9021 2.46447 14.9645C3.40215 14.0268 4.67392 13.5 6 13.5H16C17.3261 13.5 18.5978 14.0268 19.5355 14.9645C20.4732 15.9021 21 17.1739 21 18.5C21 19.163 20.7366 19.7989 20.2678 20.2678C19.7989 20.7366 19.163 21 18.5 21H3.5C2.83696 21 2.20107 20.7366 1.73223 20.2678C1.26339 19.7989 1 19.163 1 18.5Z"
+                stroke="white" stroke-width="2" stroke-linejoin="round" />
+              <path
+                d="M11 8.5C13.0711 8.5 14.75 6.82107 14.75 4.75C14.75 2.67893 13.0711 1 11 1C8.92893 1 7.25 2.67893 7.25 4.75C7.25 6.82107 8.92893 8.5 11 8.5Z"
+                stroke="white" stroke-width="2" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </nav>
+  </footer>
+
+  <!-- Swiper JS -->
+
+  <script src="assets/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/jquery-3.6.1.min.js" defer></script>
+  <script src="assets/slick-1.8.1/slick/slick.min.js" defer></script>
+
+  <script src="assets/js/main.js" defer></script>
+  <!-- <script src="assets/js/nav.js" defer></script>-->
+  <script src="assets/js/home.js" defer></script>
+
+</body>
+
+</html>

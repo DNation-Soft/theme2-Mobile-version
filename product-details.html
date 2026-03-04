@@ -1,0 +1,1365 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your website description here">
+  <meta name="keywords" content="keyword1, keyword2, keyword3">
+  <meta name="author" content="Your Name or Company">
+
+  <!-- Bootstrap CSS -->
+  <title>Dashboard</title>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <!-- fonts start  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet">
+  </noscript>
+
+  <link rel="stylesheet" href="assets/animate/animate.min.css" media="print" onload="this.media='all'">
+
+  <noscript>
+    <link rel="stylesheet" href="assets/animate/animate.min.css">
+  </noscript>
+
+  <link rel="preload" href="assets/img/p-details/1.png">
+  <!-- Non-critical CSS (preloaded, applied via JS) -->
+  <link rel="stylesheet" href="assets/bootstrap/bootstrap.min.css">
+  <style>
+    /* Critical CSS for https://ccart2m.netlify.app/product-details */
+    @charset "UTF-8";
+
+    :root {
+      --animate-duration: 1s;
+      --animate-delay: 1s;
+      --animate-repeat: 1
+    }
+
+    @charset "UTF-8";
+
+    :root {
+      --bs-blue: #0d6efd;
+      --bs-indigo: #6610f2;
+      --bs-purple: #6f42c1;
+      --bs-pink: #d63384;
+      --bs-red: #dc3545;
+      --bs-orange: #fd7e14;
+      --bs-yellow: #ffc107;
+      --bs-green: #198754;
+      --bs-teal: #20c997;
+      --bs-cyan: #0dcaf0;
+      --bs-black: #000;
+      --bs-white: #fff;
+      --bs-gray: #6c757d;
+      --bs-gray-dark: #343a40;
+      --bs-gray-100: #f8f9fa;
+      --bs-gray-200: #e9ecef;
+      --bs-gray-300: #dee2e6;
+      --bs-gray-400: #ced4da;
+      --bs-gray-500: #adb5bd;
+      --bs-gray-600: #6c757d;
+      --bs-gray-700: #495057;
+      --bs-gray-800: #343a40;
+      --bs-gray-900: #212529;
+      --bs-primary: #0d6efd;
+      --bs-secondary: #6c757d;
+      --bs-success: #198754;
+      --bs-info: #0dcaf0;
+      --bs-warning: #ffc107;
+      --bs-danger: #dc3545;
+      --bs-light: #f8f9fa;
+      --bs-dark: #212529;
+      --bs-primary-rgb: 13, 110, 253;
+      --bs-secondary-rgb: 108, 117, 125;
+      --bs-success-rgb: 25, 135, 84;
+      --bs-info-rgb: 13, 202, 240;
+      --bs-warning-rgb: 255, 193, 7;
+      --bs-danger-rgb: 220, 53, 69;
+      --bs-light-rgb: 248, 249, 250;
+      --bs-dark-rgb: 33, 37, 41;
+      --bs-primary-text-emphasis: #052c65;
+      --bs-secondary-text-emphasis: #2b2f32;
+      --bs-success-text-emphasis: #0a3622;
+      --bs-info-text-emphasis: #055160;
+      --bs-warning-text-emphasis: #664d03;
+      --bs-danger-text-emphasis: #58151c;
+      --bs-light-text-emphasis: #495057;
+      --bs-dark-text-emphasis: #495057;
+      --bs-primary-bg-subtle: #cfe2ff;
+      --bs-secondary-bg-subtle: #e2e3e5;
+      --bs-success-bg-subtle: #d1e7dd;
+      --bs-info-bg-subtle: #cff4fc;
+      --bs-warning-bg-subtle: #fff3cd;
+      --bs-danger-bg-subtle: #f8d7da;
+      --bs-light-bg-subtle: #fcfcfd;
+      --bs-dark-bg-subtle: #ced4da;
+      --bs-primary-border-subtle: #9ec5fe;
+      --bs-secondary-border-subtle: #c4c8cb;
+      --bs-success-border-subtle: #a3cfbb;
+      --bs-info-border-subtle: #9eeaf9;
+      --bs-warning-border-subtle: #ffe69c;
+      --bs-danger-border-subtle: #f1aeb5;
+      --bs-light-border-subtle: #e9ecef;
+      --bs-dark-border-subtle: #adb5bd;
+      --bs-white-rgb: 255, 255, 255;
+      --bs-black-rgb: 0, 0, 0;
+      --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+      --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
+      --bs-body-font-family: var(--bs-font-sans-serif);
+      --bs-body-font-size: 1rem;
+      --bs-body-font-weight: 400;
+      --bs-body-line-height: 1.5;
+      --bs-body-color: #212529;
+      --bs-body-color-rgb: 33, 37, 41;
+      --bs-body-bg: #fff;
+      --bs-body-bg-rgb: 255, 255, 255;
+      --bs-emphasis-color: #000;
+      --bs-emphasis-color-rgb: 0, 0, 0;
+      --bs-secondary-color: rgba(33, 37, 41, 0.75);
+      --bs-secondary-color-rgb: 33, 37, 41;
+      --bs-secondary-bg: #e9ecef;
+      --bs-secondary-bg-rgb: 233, 236, 239;
+      --bs-tertiary-color: rgba(33, 37, 41, 0.5);
+      --bs-tertiary-color-rgb: 33, 37, 41;
+      --bs-tertiary-bg: #f8f9fa;
+      --bs-tertiary-bg-rgb: 248, 249, 250;
+      --bs-heading-color: inherit;
+      --bs-link-color: #0d6efd;
+      --bs-link-color-rgb: 13, 110, 253;
+      --bs-link-decoration: underline;
+      --bs-link-hover-color: #0a58ca;
+      --bs-link-hover-color-rgb: 10, 88, 202;
+      --bs-code-color: #d63384;
+      --bs-highlight-color: #212529;
+      --bs-highlight-bg: #fff3cd;
+      --bs-border-width: 1px;
+      --bs-border-style: solid;
+      --bs-border-color: #dee2e6;
+      --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+      --bs-border-radius: 0.375rem;
+      --bs-border-radius-sm: 0.25rem;
+      --bs-border-radius-lg: 0.5rem;
+      --bs-border-radius-xl: 1rem;
+      --bs-border-radius-xxl: 2rem;
+      --bs-border-radius-2xl: var(--bs-border-radius-xxl);
+      --bs-border-radius-pill: 50rem;
+      --bs-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+      --bs-box-shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+      --bs-box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+      --bs-box-shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.075);
+      --bs-focus-ring-width: 0.25rem;
+      --bs-focus-ring-opacity: 0.25;
+      --bs-focus-ring-color: rgba(13, 110, 253, 0.25);
+      --bs-form-valid-color: #198754;
+      --bs-form-valid-border-color: #198754;
+      --bs-form-invalid-color: #dc3545;
+      --bs-form-invalid-border-color: #dc3545
+    }
+
+    *,
+    ::after,
+    ::before {
+      box-sizing: border-box
+    }
+
+    @media (prefers-reduced-motion:no-preference) {
+      :root {
+        scroll-behavior: smooth
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--bs-body-font-family);
+      font-size: var(--bs-body-font-size);
+      font-weight: var(--bs-body-font-weight);
+      line-height: var(--bs-body-line-height);
+      color: var(--bs-body-color);
+      text-align: var(--bs-body-text-align);
+      background-color: var(--bs-body-bg);
+      -webkit-text-size-adjust: 100%
+    }
+
+    h2 {
+      margin-top: 0;
+      margin-bottom: .5rem;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--bs-heading-color)
+    }
+
+    h2 {
+      font-size: calc(1.325rem + .9vw)
+    }
+
+    @media (min-width:1200px) {
+      h2 {
+        font-size: 2rem
+      }
+    }
+
+    ul {
+      padding-left: 2rem
+    }
+
+    ul {
+      margin-top: 0;
+      margin-bottom: 1rem
+    }
+
+    ul ul {
+      margin-bottom: 0
+    }
+
+    a {
+      color: rgba(var(--bs-link-color-rgb), var(--bs-link-opacity, 1));
+      text-decoration: underline
+    }
+
+    img,
+    svg {
+      vertical-align: middle
+    }
+
+    button {
+      border-radius: 0
+    }
+
+    button,
+    input,
+    select {
+      margin: 0;
+      font-family: inherit;
+      font-size: inherit;
+      line-height: inherit
+    }
+
+    button,
+    select {
+      text-transform: none
+    }
+
+    select {
+      word-wrap: normal
+    }
+
+    [type=button],
+    button {
+      -webkit-appearance: button
+    }
+
+    ::-moz-focus-inner {
+      padding: 0;
+      border-style: none
+    }
+
+    ::-webkit-datetime-edit-day-field,
+    ::-webkit-datetime-edit-fields-wrapper,
+    ::-webkit-datetime-edit-hour-field,
+    ::-webkit-datetime-edit-minute,
+    ::-webkit-datetime-edit-month-field,
+    ::-webkit-datetime-edit-text,
+    ::-webkit-datetime-edit-year-field {
+      padding: 0
+    }
+
+    ::-webkit-inner-spin-button {
+      height: auto
+    }
+
+    ::-webkit-search-decoration {
+      -webkit-appearance: none
+    }
+
+    ::-webkit-color-swatch-wrapper {
+      padding: 0
+    }
+
+    ::-webkit-file-upload-button {
+      font: inherit;
+      -webkit-appearance: button
+    }
+
+    ::file-selector-button {
+      font: inherit;
+      -webkit-appearance: button
+    }
+
+    .img-fluid {
+      max-width: 100%;
+      height: auto
+    }
+
+    .container,
+    .container-fluid {
+      --bs-gutter-x: 1.5rem;
+      --bs-gutter-y: 0;
+      width: 100%;
+      padding-right: calc(var(--bs-gutter-x) * .5);
+      padding-left: calc(var(--bs-gutter-x) * .5);
+      margin-right: auto;
+      margin-left: auto
+    }
+
+    @media (min-width:576px) {
+      .container {
+        max-width: 540px
+      }
+    }
+
+    @media (min-width:768px) {
+      .container {
+        max-width: 720px
+      }
+    }
+
+    @media (min-width:992px) {
+      .container {
+        max-width: 960px
+      }
+    }
+
+    @media (min-width:1200px) {
+      .container {
+        max-width: 1140px
+      }
+    }
+
+    @media (min-width:1400px) {
+      .container {
+        max-width: 1320px
+      }
+    }
+
+    :root {
+      --bs-breakpoint-xs: 0;
+      --bs-breakpoint-sm: 576px;
+      --bs-breakpoint-md: 768px;
+      --bs-breakpoint-lg: 992px;
+      --bs-breakpoint-xl: 1200px;
+      --bs-breakpoint-xxl: 1400px
+    }
+
+    .form-select {
+      --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23343a40' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+      display: block;
+      width: 100%;
+      padding: .375rem 2.25rem .375rem .75rem;
+      font-size: 1rem;
+      font-weight: 400;
+      line-height: 1.5;
+      color: var(--bs-body-color);
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background-color: var(--bs-body-bg);
+      background-image: var(--bs-form-select-bg-img), var(--bs-form-select-bg-icon, none);
+      background-repeat: no-repeat;
+      background-position: right .75rem center;
+      background-size: 16px 12px;
+      border: var(--bs-border-width) solid var(--bs-border-color);
+      border-radius: var(--bs-border-radius)
+    }
+
+    .form-select:-moz-focusring {
+      color: transparent;
+      text-shadow: 0 0 0 var(--bs-body-color)
+    }
+
+    .btn {
+      --bs-btn-padding-x: 0.75rem;
+      --bs-btn-padding-y: 0.375rem;
+      --bs-btn-font-family: ;
+      --bs-btn-font-size: 1rem;
+      --bs-btn-font-weight: 400;
+      --bs-btn-line-height: 1.5;
+      --bs-btn-color: var(--bs-body-color);
+      --bs-btn-bg: transparent;
+      --bs-btn-border-width: var(--bs-border-width);
+      --bs-btn-border-color: transparent;
+      --bs-btn-border-radius: var(--bs-border-radius);
+      --bs-btn-hover-border-color: transparent;
+      --bs-btn-box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 1px 1px rgba(0, 0, 0, 0.075);
+      --bs-btn-disabled-opacity: 0.65;
+      --bs-btn-focus-box-shadow: 0 0 0 0.25rem rgba(var(--bs-btn-focus-shadow-rgb), .5);
+      display: inline-block;
+      padding: var(--bs-btn-padding-y) var(--bs-btn-padding-x);
+      font-family: var(--bs-btn-font-family);
+      font-size: var(--bs-btn-font-size);
+      font-weight: var(--bs-btn-font-weight);
+      line-height: var(--bs-btn-line-height);
+      color: var(--bs-btn-color);
+      text-align: center;
+      text-decoration: none;
+      vertical-align: middle;
+      border: var(--bs-btn-border-width) solid var(--bs-btn-border-color);
+      border-radius: var(--bs-btn-border-radius);
+      background-color: var(--bs-btn-bg)
+    }
+
+    .btn-light {
+      --bs-btn-color: #000;
+      --bs-btn-bg: #f8f9fa;
+      --bs-btn-border-color: #f8f9fa;
+      --bs-btn-hover-color: #000;
+      --bs-btn-hover-bg: #d3d4d5;
+      --bs-btn-hover-border-color: #c6c7c8;
+      --bs-btn-focus-shadow-rgb: 211, 212, 213;
+      --bs-btn-active-color: #000;
+      --bs-btn-active-bg: #c6c7c8;
+      --bs-btn-active-border-color: #babbbc;
+      --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+      --bs-btn-disabled-color: #000;
+      --bs-btn-disabled-bg: #f8f9fa;
+      --bs-btn-disabled-border-color: #f8f9fa
+    }
+
+    .btn-link {
+      --bs-btn-font-weight: 400;
+      --bs-btn-color: var(--bs-link-color);
+      --bs-btn-bg: transparent;
+      --bs-btn-border-color: transparent;
+      --bs-btn-hover-color: var(--bs-link-hover-color);
+      --bs-btn-hover-border-color: transparent;
+      --bs-btn-active-color: var(--bs-link-hover-color);
+      --bs-btn-active-border-color: transparent;
+      --bs-btn-disabled-color: #6c757d;
+      --bs-btn-disabled-border-color: transparent;
+      --bs-btn-box-shadow: 0 0 0 #000;
+      --bs-btn-focus-shadow-rgb: 49, 132, 253;
+      text-decoration: underline
+    }
+
+    .collapse:not(.show) {
+      display: none
+    }
+
+    .nav-link {
+      display: block;
+      padding: var(--bs-nav-link-padding-y) var(--bs-nav-link-padding-x);
+      font-size: var(--bs-nav-link-font-size);
+      font-weight: var(--bs-nav-link-font-weight);
+      color: var(--bs-nav-link-color);
+      text-decoration: none;
+      background: 0 0;
+      border: 0
+    }
+
+    .navbar {
+      --bs-navbar-padding-x: 0;
+      --bs-navbar-padding-y: 0.5rem;
+      --bs-navbar-color: rgba(var(--bs-emphasis-color-rgb), 0.65);
+      --bs-navbar-hover-color: rgba(var(--bs-emphasis-color-rgb), 0.8);
+      --bs-navbar-disabled-color: rgba(var(--bs-emphasis-color-rgb), 0.3);
+      --bs-navbar-active-color: rgba(var(--bs-emphasis-color-rgb), 1);
+      --bs-navbar-brand-padding-y: 0.3125rem;
+      --bs-navbar-brand-margin-end: 1rem;
+      --bs-navbar-brand-font-size: 1.25rem;
+      --bs-navbar-brand-color: rgba(var(--bs-emphasis-color-rgb), 1);
+      --bs-navbar-brand-hover-color: rgba(var(--bs-emphasis-color-rgb), 1);
+      --bs-navbar-nav-link-padding-x: 0.5rem;
+      --bs-navbar-toggler-padding-y: 0.25rem;
+      --bs-navbar-toggler-padding-x: 0.75rem;
+      --bs-navbar-toggler-font-size: 1.25rem;
+      --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+      --bs-navbar-toggler-border-color: rgba(var(--bs-emphasis-color-rgb), 0.15);
+      --bs-navbar-toggler-border-radius: var(--bs-border-radius);
+      --bs-navbar-toggler-focus-width: 0.25rem;
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: var(--bs-navbar-padding-y) var(--bs-navbar-padding-x)
+    }
+
+    .navbar>.container {
+      display: flex;
+      flex-wrap: inherit;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .navbar-dark {
+      --bs-navbar-color: rgba(255, 255, 255, 0.55);
+      --bs-navbar-hover-color: rgba(255, 255, 255, 0.75);
+      --bs-navbar-disabled-color: rgba(255, 255, 255, 0.25);
+      --bs-navbar-active-color: #fff;
+      --bs-navbar-brand-color: #fff;
+      --bs-navbar-brand-hover-color: #fff;
+      --bs-navbar-toggler-border-color: rgba(255, 255, 255, 0.1);
+      --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e")
+    }
+
+    .btn-close {
+      --bs-btn-close-color: #000;
+      --bs-btn-close-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M.293.293a1 1 0 0 1 1.414 0L8 6.586 14.293.293a1 1 0 1 1 1.414 1.414L9.414 8l6.293 6.293a1 1 0 0 1-1.414 1.414L8 9.414l-6.293 6.293a1 1 0 0 1-1.414-1.414L6.586 8 .293 1.707a1 1 0 0 1 0-1.414'/%3e%3c/svg%3e");
+      --bs-btn-close-opacity: 0.5;
+      --bs-btn-close-hover-opacity: 0.75;
+      --bs-btn-close-focus-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+      --bs-btn-close-focus-opacity: 1;
+      --bs-btn-close-disabled-opacity: 0.25;
+      box-sizing: content-box;
+      width: 1em;
+      height: 1em;
+      padding: .25em .25em;
+      color: var(--bs-btn-close-color);
+      background: transparent var(--bs-btn-close-bg) center/1em auto no-repeat;
+      filter: var(--bs-btn-close-filter);
+      border: 0;
+      border-radius: .375rem;
+      opacity: var(--bs-btn-close-opacity)
+    }
+
+    .btn-close-white {
+      --bs-btn-close-filter: invert(1) grayscale(100%) brightness(200%)
+    }
+
+    :root {
+      --bs-btn-close-filter:
+    }
+
+    :root {
+      --bs-carousel-indicator-active-bg: #fff;
+      --bs-carousel-caption-color: #fff;
+      --bs-carousel-control-icon-filter:
+    }
+
+    .visually-hidden {
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important
+    }
+
+    .visually-hidden:not(caption) {
+      position: absolute !important
+    }
+
+    .object-fit-cover {
+      -o-object-fit: cover !important;
+      object-fit: cover !important
+    }
+
+    .d-flex {
+      display: flex !important
+    }
+
+    .d-none {
+      display: none !important
+    }
+
+    .position-relative {
+      position: relative !important
+    }
+
+    .position-absolute {
+      position: absolute !important
+    }
+
+    .w-100 {
+      width: 100% !important
+    }
+
+    .justify-content-between {
+      justify-content: space-between !important
+    }
+
+    .justify-content-around {
+      justify-content: space-around !important
+    }
+
+    .align-items-center {
+      align-items: center !important
+    }
+
+    .my-0 {
+      margin-top: 0 !important;
+      margin-bottom: 0 !important
+    }
+
+    .mt-2 {
+      margin-top: .5rem !important
+    }
+
+    .mb-5 {
+      margin-bottom: 3rem !important
+    }
+
+    .p-0 {
+      padding: 0 !important
+    }
+
+    .px-0 {
+      padding-right: 0 !important;
+      padding-left: 0 !important
+    }
+
+    .px-3 {
+      padding-right: 1rem !important;
+      padding-left: 1rem !important
+    }
+
+    .py-0 {
+      padding-top: 0 !important;
+      padding-bottom: 0 !important
+    }
+
+    .pt-5 {
+      padding-top: 3rem !important
+    }
+
+    .fs-3 {
+      font-size: calc(1.3rem + .6vw) !important
+    }
+
+    .fs-4 {
+      font-size: calc(1.275rem + .3vw) !important
+    }
+
+    .text-white {
+      --bs-text-opacity: 1;
+      color: rgba(var(--bs-white-rgb), var(--bs-text-opacity)) !important
+    }
+
+    @media (min-width:1200px) {
+      .fs-3 {
+        font-size: 1.75rem !important
+      }
+
+      .fs-4 {
+        font-size: 1.5rem !important
+      }
+    }
+
+    :root {
+      --font-primary: "Roboto", sans-serif;
+      --color-primary: #101010;
+      --color-secondary: #F3F3F3;
+      --color-text: #2E2E2E;
+      --color-badge-red: #FF4B4B;
+      --color-badge-green: #18A437;
+      --color-green: #00A650
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-primary)
+    }
+
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #1F1F1F !important;
+      z-index: 1000;
+      box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.5) !important;
+      max-width: 100vw
+    }
+
+    .bottom-nav .nav-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #aaa;
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 8px 0 6px !important;
+      position: relative;
+      flex: 1;
+      text-align: center;
+      text-decoration: none;
+      width: 65px;
+      max-width: 65px;
+      height: 62px
+    }
+
+    .bottom-nav .nav-link.active {
+      color: #ffffff;
+      background: #000
+    }
+
+    .top-bar {
+      height: 56px;
+      background: #000;
+      color: white
+    }
+
+    .side-menu {
+      position: fixed;
+      top: 0;
+      left: -280px;
+      width: 280px;
+      height: 100%;
+      background: #111;
+      color: white;
+      z-index: 1040;
+      overflow-y: auto;
+      padding-bottom: 2rem
+    }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.5);
+      opacity: 0;
+      visibility: hidden;
+      z-index: 1035
+    }
+
+    .menu-header {
+      padding: 1rem;
+      border-bottom: 1px solid #333;
+      font-size: 1.25rem;
+      font-weight: bold
+    }
+
+    .category-list {
+      list-style: none;
+      padding: 0;
+      margin: 0
+    }
+
+    .category-list li a {
+      display: flex;
+      align-items: center;
+      padding: 0.85rem 1.25rem;
+      color: #ddd;
+      text-decoration: none;
+      border-bottom: 1px solid #222
+    }
+
+    .has-submenu::after {
+      content: "›";
+      margin-left: auto;
+      font-size: 1.4rem;
+      opacity: 0.7
+    }
+
+    .submenu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      background: #1a1a1a;
+      max-height: 0;
+      overflow: hidden
+    }
+
+    .submenu li a {
+      padding-left: 2.4rem;
+      border-bottom: 1px solid #2a2a2a
+    }
+
+    .submenu .submenu li a {
+      padding-left: 3.6rem
+    }
+
+    .submenu .submenu .submenu li a {
+      padding-left: 4.8rem
+    }
+
+    .btn-close-white {
+      filter: invert(1)
+    }
+
+    .product-action-box {
+      border-radius: 12px;
+      padding: 18px;
+      margin: 0 auto
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px
+    }
+
+    .current-price {
+      position: relative;
+      font-size: 24px;
+      font-weight: 700;
+      color: #2E2E2E
+    }
+
+    .currency {
+      position: absolute;
+      top: -1px;
+      left: -12px;
+      font-size: 14px
+    }
+
+    .quantity-group {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ced4da;
+      border-radius: 0px;
+      overflow: hidden;
+      background: #fff
+    }
+
+    .quantity-btn {
+      width: 38px;
+      height: 38px;
+      background: #f1f3f5;
+      border: none;
+      font-size: 1.3rem;
+      color: #353535;
+      display: flex;
+      align-items: center;
+      justify-content: center
+    }
+
+    .quantity-input {
+      width: 60px;
+      text-align: center;
+      border: none;
+      font-size: 16px;
+      background: transparent
+    }
+
+    .product-title {
+      font-size: 16px;
+      font-weight: 400;
+      margin-bottom: 8px;
+      line-height: 26px;
+      color: #474747
+    }
+
+    .product-desc {
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: 400;
+      margin-bottom: 8px;
+      line-height: 26px;
+      color: #474747
+    }
+
+    .rating {
+      color: #000000;
+      font-size: 20px;
+      margin-bottom: 6px
+    }
+
+    .rating-count {
+      color: #6c757d;
+      font-size: 12px;
+      margin-left: 8px
+    }
+
+    .stock-info {
+      font-size: 12px;
+      font-weight: 400;
+      color: #2E2E2E;
+      margin-top: 12px;
+      margin-bottom: 26px
+    }
+
+    .stock-info .stock-qty {
+      color: #2E2E2E;
+      font-weight: 600
+    }
+
+    .specs-container {
+      border-radius: 10px;
+      margin: 0 auto
+    }
+
+    .variant-selectors {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 28px;
+      flex-wrap: wrap
+    }
+
+    .variant-dropdown {
+      flex: 1
+    }
+
+    .variant-dropdown .form-select {
+      background: #000;
+      color: white;
+      border: none;
+      border-radius: 0 !important;
+      border-radius: 8px;
+      padding: 6px 8px;
+      font-weight: 500;
+      background: #000 url("data:image/svg+xml,%3Csvg width='16' height='16' viewBox='0 0 16 16' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8.36245 10.6203L13.6725 5.04729C13.7611 4.9543 13.8105 4.83076 13.8105 4.70229C13.8105 4.57382 13.7611 4.45028 13.6725 4.35729L13.6665 4.35129C13.6235 4.30606 13.5718 4.27004 13.5144 4.24542C13.4571 4.22081 13.3953 4.20812 13.333 4.20812C13.2706 4.20812 13.2088 4.22081 13.1515 4.24542C13.0942 4.27004 13.0424 4.30606 12.9995 4.35129L7.99945 9.59929L3.00145 4.35129C2.95848 4.30606 2.90675 4.27004 2.84942 4.24542C2.79209 4.22081 2.73035 4.20812 2.66795 4.20812C2.60556 4.20812 2.54382 4.22081 2.48649 4.24542C2.42915 4.27004 2.37743 4.30606 2.33445 4.35129L2.32845 4.35729C2.23981 4.45028 2.19036 4.57382 2.19036 4.70229C2.19036 4.83076 2.23981 4.9543 2.32845 5.04729L7.63845 10.6203C7.68515 10.6693 7.74131 10.7083 7.80354 10.735C7.86576 10.7616 7.93276 10.7754 8.00045 10.7754C8.06815 10.7754 8.13514 10.7616 8.19737 10.735C8.25959 10.7083 8.31575 10.6693 8.36245 10.6203Z' fill='white'/%3E%3C/svg%3E") no-repeat right 0.75rem center
+    }
+
+    .variant-dropdown .form-select option {
+      background: #222;
+      color: white
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: none !important;
+      font-size: 1rem
+    }
+
+    .spec-row:last-child {
+      border-bottom: none
+    }
+
+    .spec-label {
+      font-weight: 600;
+      color: #2E2E2E;
+      flex: 0 0 48%
+    }
+
+    .spec-value {
+      color: #000;
+      text-align: right;
+      font-weight: 300;
+      flex: 0 0 48%
+    }
+
+    .see-more {
+      display: block;
+      font-size: 14px;
+      margin-top: 20px;
+      padding: 0;
+      color: #2E2E2E;
+      background-color: unset !important;
+      font-weight: 500;
+      text-decoration: none;
+      border: none !important
+    }
+
+    .floting-btn-container {
+      z-index: 999;
+      width: 100%;
+      top: 5px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: space-between
+    }
+
+    .floting-btn {
+      border: none;
+      background: #D9D9D9;
+      width: 35px;
+      height: 35px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%
+    }
+
+    .floting-btn.back {
+      margin-left: 16px
+    }
+
+    .floting-btn.favorite {
+      margin-right: 16px
+    }
+
+    .p-details-slider {
+      min-height: 239px;
+      max-height: 320px
+    }
+  </style>
+  <link rel="preload" href="assets/slick-1.8.1/slick/slick.css" as="style" onload="this.rel='stylesheet'">
+  <link rel="preload" href="assets/slick-1.8.1/slick/slick-theme.css" as="style" onload="this.rel='stylesheet'">
+  <link rel="preload" href="assets/css/style.css" as="style" onload="this.rel='stylesheet'">
+  <link rel="preload" href="assets/css/product-detail.css" as="style" onload="this.rel='stylesheet'">
+
+  <noscript>
+    <link rel="stylesheet" href="assets/slick-1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="assets/slick-1.8.1/slick/slick-theme.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/product-detail.css">
+  </noscript>
+  <style>
+    .floting-btn-container {
+      z-index: 999;
+      width: 100%;
+      top: 5px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .floting-btn {
+      border: none;
+      background: #D9D9D9;
+      width: 35px;
+      height: 35px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 50%;
+    }
+
+    .floting-btn.back {
+      margin-left: 16px;
+    }
+
+    .floting-btn.favorite {
+      margin-right: 16px;
+    }
+
+    .p-details-slider {
+      min-height: 239px;
+      max-height: 320px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top bar -->
+  <header>
+
+    <div class="container-fluid top-bar d-flex align-items-center justify-content-between px-3">
+      <button class="btn btn-link text-white fs-3 p-0" id="menuToggle" aria-label="category-bar">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 11.5V9.58333H17.25V11.5H0ZM0 6.70833V4.79167H17.25V6.70833H0ZM0 1.91667V0H17.25V1.91667H0Z"
+            fill="white" />
+        </svg>
+      </button>
+      <button class="btn btn-link text-white fs-4 p-0" aria-label="notification-bar">
+        <svg width="15" height="16" viewBox="0 0 15 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M1.61514 5.83333C1.61514 4.28624 2.22972 2.80251 3.32368 1.70854C4.41764 0.614582 5.90137 0 7.44847 0C8.99557 0 10.4793 0.614582 11.5733 1.70854C12.6672 2.80251 13.2818 4.28624 13.2818 5.83333V8.97L14.8001 12.0067C14.87 12.1464 14.903 12.3017 14.896 12.4579C14.889 12.614 14.8422 12.7657 14.76 12.8986C14.6779 13.0315 14.5631 13.1413 14.4266 13.2173C14.2901 13.2934 14.1364 13.3334 13.9801 13.3333H10.6768C10.4914 14.0485 10.0738 14.6819 9.48952 15.1341C8.90522 15.5863 8.1873 15.8316 7.44847 15.8316C6.70964 15.8316 5.99172 15.5863 5.40742 15.1341C4.82311 14.6819 4.4055 14.0485 4.22014 13.3333H0.916803C0.760534 13.3334 0.606854 13.2934 0.470358 13.2173C0.333863 13.1413 0.219084 13.0315 0.136923 12.8986C0.0547626 12.7657 0.00794809 12.614 0.000926074 12.4579C-0.00609595 12.3017 0.0269077 12.1464 0.0968023 12.0067L1.61514 8.97V5.83333ZM6.00514 13.3333C6.15142 13.5867 6.36182 13.7971 6.61517 13.9433C6.86853 14.0896 7.15592 14.1666 7.44847 14.1666C7.74102 14.1666 8.02841 14.0896 8.28177 13.9433C8.53512 13.7971 8.74552 13.5867 8.8918 13.3333H6.00514ZM7.44847 1.66667C6.3434 1.66667 5.28359 2.10565 4.50219 2.88706C3.72079 3.66846 3.2818 4.72826 3.2818 5.83333V8.97C3.28179 9.22861 3.22159 9.48367 3.10597 9.715L2.13097 11.6667H12.7668L11.7918 9.715C11.6759 9.48374 11.6154 9.22868 11.6151 8.97V5.83333C11.6151 4.72826 11.1761 3.66846 10.3947 2.88706C9.61335 2.10565 8.55354 1.66667 7.44847 1.66667Z"
+            fill="white" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+
+  <main class="mb-5">
+    <section class="container">
+      <!-- Overlay & Side Menu -->
+      <h2 class="visually-hidden">Overlay & Side Menu</h2>
+      <div class="overlay" id="overlay"></div>
+      <div class="side-menu" id="sideMenu">
+        <div class="d-flex justify-content-between align-items-center menu-header">
+          Shop by Categories
+          <button type="button" class="btn-close btn-close-white" id="closeMenu"
+            aria-label="close Menu button"></button>
+        </div>
+
+        <ul class="category-list mt-2">
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub1">
+              Smartphones & Accessories
+            </a>
+            <ul class="submenu collapse" id="sub1">
+              <!-- Level 2 -->
+              <li>
+                <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub1-1">
+                  Latest Smartphones
+                </a>
+                <ul class="submenu collapse" id="sub1-1">
+                  <!-- Level 3 -->
+                  <li>
+                    <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub1-1-1">
+                      Flagship Series
+                    </a>
+                    <ul class="submenu collapse" id="sub1-1-1">
+                      <!-- Level 4 -->
+                      <li><a href="#">Pro Max Models</a></li>
+                      <li><a href="#">Ultra Editions</a></li>
+                      <li><a href="#">Foldable Flagships</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#">Mid-range 5G</a></li>
+                  <li><a href="#">Budget Kings</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Cases & Covers</a></li>
+              <li>
+                <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub1-2">
+                  Chargers
+                </a>
+                <ul class="submenu collapse" id="sub1-2">
+                  <li><a href="#">Fast Chargers 65W+</a></li>
+                  <li><a href="#">Wireless Chargers</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub2">
+              Smart Home & Security
+            </a>
+            <ul class="submenu collapse" id="sub2">
+              <li><a href="#">Security Cameras</a></li>
+              <li>
+                <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub2-1">
+                  Smart Locks
+                </a>
+                <ul class="submenu collapse" id="sub2-1">
+                  <li>
+                    <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub2-1-1">
+                      Fingerprint + App
+                    </a>
+                    <ul class="submenu collapse" id="sub2-1-1">
+                      <li><a href="#">Wi-Fi Models</a></li>
+                      <li><a href="#">Bluetooth Only</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="#">Keypad Entry</a></li>
+                </ul>
+              </li>
+              <li><a href="#">Smart Lights</a></li>
+            </ul>
+          </li>
+
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub3">
+              Wearables & Fitness
+            </a>
+            <ul class="submenu collapse" id="sub3">
+              <li><a href="#">Smartwatches</a></li>
+              <li><a href="#">Fitness Bands</a></li>
+            </ul>
+          </li>
+
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub4">
+              Gaming & Entertainment
+            </a>
+            <ul class="submenu collapse" id="sub4">
+              <li><a href="#">Consoles & Handhelds</a></li>
+              <li><a href="#">VR Headsets</a></li>
+            </ul>
+          </li>
+
+          <!-- Level 1 -->
+          <li>
+            <a href="#" class="has-submenu" data-bs-toggle="collapse" data-bs-target="#sub5">
+              Laptop & Computer Gadgets
+            </a>
+            <ul class="submenu collapse" id="sub5">
+              <li><a href="#">Laptops 2025-2026</a></li>
+              <li><a href="#">Accessories</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#">Popular Deals</a></li>
+          <li><a href="#">New Arrivals</a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="position-relative">
+      <h2 class="visually-hidden">product details slider</h2>
+      <div class="floting-btn-container position-absolute">
+        <button class="floting-btn back" aria-label="back button"><svg width="12" height="24" viewBox="0 0 12 24"
+            fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M9.54801 17.4198L8.48701 18.4798L2.70801 12.7028C2.61486 12.6102 2.54093 12.5001 2.49048 12.3789C2.44003 12.2576 2.41406 12.1276 2.41406 11.9963C2.41406 11.8649 2.44003 11.7349 2.49048 11.6137C2.54093 11.4924 2.61486 11.3823 2.70801 11.2898L8.48701 5.50977L9.54701 6.56977L4.12301 11.9948L9.54801 17.4198Z"
+              fill="black" />
+          </svg>
+        </button>
+        <button class="floting-btn favorite" aria-label="favorite button">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M12 21.0004L10.55 19.7004C8.86667 18.1837 7.475 16.8754 6.375 15.7754C5.275 14.6754 4.4 13.6877 3.75 12.8124C3.1 11.9371 2.646 11.1331 2.388 10.4004C2.13 9.66772 2.00067 8.91772 2 8.15039C2 6.58372 2.525 5.27539 3.575 4.22539C4.625 3.17539 5.93333 2.65039 7.5 2.65039C8.36667 2.65039 9.19167 2.83372 9.975 3.20039C10.7583 3.56706 11.4333 4.08372 12 4.75039C12.5667 4.08372 13.2417 3.56706 14.025 3.20039C14.8083 2.83372 15.6333 2.65039 16.5 2.65039C18.0667 2.65039 19.375 3.17539 20.425 4.22539C21.475 5.27539 22 6.58372 22 8.15039C22 8.91706 21.871 9.66706 21.613 10.4004C21.355 11.1337 20.9007 11.9377 20.25 12.8124C19.5993 13.6871 18.7243 14.6747 17.625 15.7754C16.5257 16.8761 15.134 18.1844 13.45 19.7004L12 21.0004ZM12 18.3004C13.6 16.8671 14.9167 15.6381 15.95 14.6134C16.9833 13.5887 17.8 12.6971 18.4 11.9384C19 11.1797 19.4167 10.5044 19.65 9.91239C19.8833 9.32039 20 8.73306 20 8.15039C20 7.15039 19.6667 6.31706 19 5.65039C18.3333 4.98372 17.5 4.65039 16.5 4.65039C15.7167 4.65039 14.9917 4.87106 14.325 5.31239C13.6583 5.75372 13.2 6.31639 12.95 7.00039H11.05C10.8 6.31706 10.3417 5.75472 9.675 5.31339C9.00833 4.87206 8.28333 4.65106 7.5 4.65039C6.5 4.65039 5.66667 4.98372 5 5.65039C4.33333 6.31706 4 7.15039 4 8.15039C4 8.73372 4.11667 9.32139 4.35 9.91339C4.58333 10.5054 5 11.1804 5.6 11.9384C6.2 12.6964 7.01667 13.5881 8.05 14.6134C9.08333 15.6387 10.4 16.8677 12 18.3004Z"
+              fill="black" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-details-slider ">
+        <div class="">
+          <img src="assets/img/p-details/1.png" fetchpriority="high" class="img-fluid object-fit-cover w-100" alt="">
+        </div>
+        <div class="">
+          <img src="assets/img/p-details/1.png" fetchpriority="high" class="img-fluid object-fit-cover w-100" alt="">
+        </div>
+        <div class="">
+          <img src="assets/img/p-details/1.png" fetchpriority="high" class="img-fluid object-fit-cover w-100" alt="">
+        </div>
+        <div class="">
+          <img src="assets/img/p-details/1.png" fetchpriority="high" class="img-fluid object-fit-cover w-100" alt="">
+        </div>
+      </div>
+      <div class="product-action-box">
+
+        <div class="price-row">
+          <div class="quantity-group">
+            <button class="quantity-btn" type="button">-</button>
+            <input type="number" class="quantity-input" value="1" min="1" max="50" aria-label="Quantity">
+            <button class="quantity-btn" type="button">+</button>
+          </div>
+
+          <div class="current-price"><span class="currency">৳</span> 200</div>
+        </div>
+
+        <div class="product-title">
+          Neutrogena Sport Face Sunscreen SPF 70+ Oil-Free Facial Sunscreen Lotion with Broad Spectrum UVA/UVB Sun
+          Protection
+        </div>
+
+        <div class="rating">
+          ★★★★★
+          <span class="rating-count">200 Rating</span>
+        </div>
+
+        <div class="stock-info">
+          IN STOCK <span class="stock-qty">(50)</span>
+        </div>
+
+        <div class="specs-container">
+
+          <!-- Variant selectors -->
+          <div class="variant-selectors">
+            <div class="variant-dropdown">
+              <select class="form-select" aria-label="Select Size">
+                <option selected>Select Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+                <option>XXL</option>
+              </select>
+            </div>
+
+            <div class="variant-dropdown">
+              <select class="form-select" aria-label="Select Color">
+                <option selected>Select Color</option>
+                <option>Black</option>
+                <option>White</option>
+                <option>Blue</option>
+                <option>Red</option>
+                <option>Green</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Specifications list -->
+          <div class="spec-list">
+            <div class="spec-row">
+              <div class="spec-label">Color</div>
+              <div class="spec-value">Black</div>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-label">Brand</div>
+              <div class="spec-value">Neutrogena</div>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-label">Hardware Interface</div>
+              <div class="spec-value">N/A</div>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-label">Special Feature</div>
+              <div class="spec-value">Oil-Free, Broad Spectrum</div>
+            </div>
+
+            <div class="spec-row">
+              <div class="spec-label">Compatible Devices</div>
+              <div class="spec-value">Face</div>
+            </div>
+          </div>
+
+          <!-- See More link -->
+          <button class="see-more btn btn-light">See More</button>
+          <div class="product-desc d-none">
+            Neutrogena Sport Face Sunscreen SPF 70+ Oil-Free Facial Sunscreen Lotion with Broad Spectrum UVA/UVB Sun
+            Protection Neutrogena Sport Face Sunscreen SPF 70+ Oil-Free Facial Sunscreen Lotion with Broad Spectrum
+            UVA/UVB Sun
+            Protection Neutrogena Sport Face Sunscreen SPF 70+ Oil-Free Facial Sunscreen Lotion with Broad Spectrum
+            UVA/UVB Sun
+            Protection Neutrogena Sport Face Sunscreen SPF 70+ Oil-Free Facial Sunscreen Lotion with Broad Spectrum
+            UVA/UVB Sun
+            Protection
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="pt-5">
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav navbar navbar-dark p-0">
+      <div class="container justify-content-around px-0 py-0 my-0">
+        <!-- Home -->
+        <a class="nav-link active" aria-label="Home" href="/index.html">
+          <span>
+            <svg width="20" height="22" viewBox="0 0 20 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M2.5 19.375H6.25V13.125C6.25 12.7708 6.37 12.4742 6.61 12.235C6.85 11.9958 7.14667 11.8758 7.5 11.875H12.5C12.8542 11.875 13.1512 11.995 13.3912 12.235C13.6312 12.475 13.7508 12.7717 13.75 13.125V19.375H17.5V8.125L10 2.5L2.5 8.125V19.375ZM0 19.375V8.125C0 7.72917 0.0887498 7.35417 0.26625 7C0.44375 6.64583 0.688333 6.35417 1 6.125L8.5 0.5C8.9375 0.166667 9.4375 0 10 0C10.5625 0 11.0625 0.166667 11.5 0.5L19 6.125C19.3125 6.35417 19.5575 6.64583 19.735 7C19.9125 7.35417 20.0008 7.72917 20 8.125V19.375C20 20.0625 19.755 20.6512 19.265 21.1412C18.775 21.6312 18.1867 21.8758 17.5 21.875H12.5C12.1458 21.875 11.8492 21.755 11.61 21.515C11.3708 21.275 11.2508 20.9783 11.25 20.625V14.375H8.75V20.625C8.75 20.9792 8.63 21.2762 8.39 21.5162C8.15 21.7562 7.85333 21.8758 7.5 21.875H2.5C1.8125 21.875 1.22417 21.6304 0.735 21.1412C0.245833 20.6521 0.000833333 20.0633 0 19.375Z"
+                fill="white" />
+            </svg>
+          </span>
+        </a>
+        <!-- Cart -->
+        <a class="nav-link" aria-label="Cart" href="#">
+          <span>
+            <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M18.1875 13.75C19.125 13.75 19.95 13.2375 20.375 12.4625L24.85 4.35C24.9553 4.16053 25.0094 3.94684 25.0068 3.73007C25.0042 3.5133 24.945 3.30096 24.8352 3.11408C24.7253 2.92719 24.5686 2.77223 24.3804 2.66452C24.1923 2.55682 23.9793 2.50011 23.7625 2.5H5.2625L4.0875 0H0V2.5H2.5L7 11.9875L5.3125 15.0375C4.4 16.7125 5.6 18.75 7.5 18.75H22.5V16.25H7.5L8.875 13.75H18.1875ZM6.45 5H21.6375L18.1875 11.25H9.4125L6.45 5ZM7.5 20C6.125 20 5.0125 21.125 5.0125 22.5C5.0125 23.875 6.125 25 7.5 25C8.875 25 10 23.875 10 22.5C10 21.125 8.875 20 7.5 20ZM20 20C18.625 20 17.5125 21.125 17.5125 22.5C17.5125 23.875 18.625 25 20 25C21.375 25 22.5 23.875 22.5 22.5C22.5 21.125 21.375 20 20 20Z"
+                fill="white" />
+            </svg>
+          </span>
+        </a>
+        <!-- Wishlist / Heart -->
+        <a class="nav-link" aria-label="Wishlist" href="#">
+          <span>
+            <svg width="25" height="23" viewBox="0 0 25 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12.5 22.9375L10.6875 21.3125C8.58333 19.4167 6.84375 17.7813 5.46875 16.4063C4.09375 15.0313 3 13.7967 2.1875 12.7025C1.375 11.6083 0.8075 10.6033 0.485 9.6875C0.1625 8.77167 0.000833333 7.83417 0 6.875C0 4.91667 0.65625 3.28125 1.96875 1.96875C3.28125 0.65625 4.91667 0 6.875 0C7.95833 0 8.98959 0.229167 9.96875 0.6875C10.9479 1.14583 11.7917 1.79167 12.5 2.625C13.2083 1.79167 14.0521 1.14583 15.0313 0.6875C16.0104 0.229167 17.0417 0 18.125 0C20.0833 0 21.7188 0.65625 23.0313 1.96875C24.3438 3.28125 25 4.91667 25 6.875C25 7.83333 24.8388 8.77083 24.5163 9.6875C24.1938 10.6042 23.6258 11.6092 22.8125 12.7025C21.9992 13.7958 20.9054 15.0304 19.5313 16.4063C18.1571 17.7821 16.4175 19.4175 14.3125 21.3125L12.5 22.9375ZM12.5 19.5625C14.5 17.7708 16.1458 16.2346 17.4375 14.9538C18.7292 13.6729 19.75 12.5583 20.5 11.61C21.25 10.6617 21.7708 9.8175 22.0625 9.0775C22.3542 8.3375 22.5 7.60333 22.5 6.875C22.5 5.625 22.0833 4.58333 21.25 3.75C20.4167 2.91667 19.375 2.5 18.125 2.5C17.1458 2.5 16.2396 2.77583 15.4063 3.3275C14.5729 3.87917 14 4.5825 13.6875 5.4375H11.3125C11 4.58333 10.4271 3.88042 9.59375 3.32875C8.76042 2.77708 7.85417 2.50083 6.875 2.5C5.625 2.5 4.58333 2.91667 3.75 3.75C2.91667 4.58333 2.5 5.625 2.5 6.875C2.5 7.60417 2.64583 8.33875 2.9375 9.07875C3.22917 9.81875 3.75 10.6625 4.5 11.61C5.25 12.5575 6.27083 13.6721 7.5625 14.9538C8.85417 16.2354 10.5 17.7717 12.5 19.5625Z"
+                fill="white" />
+            </svg>
+          </span>
+        </a>
+        <!-- Profile / User -->
+        <a class="nav-link" aria-label="Profile" href="#">
+          <span>
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M1 18.5C1 17.1739 1.52678 15.9021 2.46447 14.9645C3.40215 14.0268 4.67392 13.5 6 13.5H16C17.3261 13.5 18.5978 14.0268 19.5355 14.9645C20.4732 15.9021 21 17.1739 21 18.5C21 19.163 20.7366 19.7989 20.2678 20.2678C19.7989 20.7366 19.163 21 18.5 21H3.5C2.83696 21 2.20107 20.7366 1.73223 20.2678C1.26339 19.7989 1 19.163 1 18.5Z"
+                stroke="white" stroke-width="2" stroke-linejoin="round" />
+              <path
+                d="M11 8.5C13.0711 8.5 14.75 6.82107 14.75 4.75C14.75 2.67893 13.0711 1 11 1C8.92893 1 7.25 2.67893 7.25 4.75C7.25 6.82107 8.92893 8.5 11 8.5Z"
+                stroke="white" stroke-width="2" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </nav>
+  </footer>
+
+  <!-- Swiper JS -->
+
+  <script src="assets/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/jquery-3.6.1.min.js" defer></script>
+  <script src="assets/slick-1.8.1/slick/slick.min.js" defer></script>
+
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/product-details.js" defer></script>
+
+  <!-- <script src="assets/js/nav.js" defer></script> -->
+
+</body>
+
+</html>
