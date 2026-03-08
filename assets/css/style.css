@@ -8,6 +8,35 @@
   --color-green: #00A650;
 }
 
+/* For Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 12px;
+  /* scrollbar width */
+}
+
+::-webkit-scrollbar-track {
+  background: #dddbdb;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #d31717;
+  border-radius: 6px;
+  border: 2px solid #000;
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin;
+  /* auto | thin */
+  scrollbar-color: #050505 #acaaaa2d;
+  /* thumb color | track color */
+}
+
+::selection {
+  color: white;
+  background: black;
+}
+
 body {
   margin: 0;
   padding: 0;
